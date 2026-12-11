@@ -1,0 +1,665 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Thomas Sheehan | Game Programmer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <nav class="navigation container">
+
+            <a class="site-logo" href="../index.html">
+                Thomas Sheehan
+            </a>
+
+            <div class="nav-links">
+
+                <a href="../index.html">Home</a>
+                <a href="../about.html">About</a>
+                <a href="../projects.html" class="active">Projects</a>
+                <a href="../index.html#skills">Skills</a>
+                <a href="../resume.html">Résumé</a>
+                <a href="../contact.html">Contact</a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- PROJECT TITLE -->
+
+        <section class="page-hero">
+
+            <div class="container">
+
+                <a href="../projects.html" class="back-link">
+                    &larr; All Projects
+                </a>
+
+                <p class="section-label">Academic Project</p>
+
+                <h1>Zero Sector</h1>
+
+                <p class="role-heading">
+                    Game Programmer
+                </p>
+
+                <div class="tags centered-tags">
+
+                    <span>Unity</span>
+                    <span>C#</span>
+                    <span>2D Space Shooter</span>
+                    <span>AI & Physics</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- GAMEPLAY DEMONSTRATION -->
+
+        <section class="section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="section-label">Demonstration</p>
+                    <h2>Gameplay</h2>
+
+                </div>
+
+                <div class="demo-reel">
+
+                    <div class="media-placeholder">
+
+                        <span class="play-icon">&#9654;</span>
+
+                        <h3>Zero Sector Gameplay</h3>
+
+                        <p>Gameplay footage coming soon</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PROJECT OVERVIEW -->
+
+        <section class="section alternate-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2>Project Overview</h2>
+
+                </div>
+
+                <div class="overview-grid">
+
+                    <article class="content-card">
+
+                        <h3>The Project</h3>
+
+                        <p>
+                            Zero Sector is a top-down space shooter
+                            inspired by the arcade game Bosconian.
+                            The project combines physics-based
+                            movement, enemy steering behaviours
+                            and environmental hazards.
+                        </p>
+
+                        <p>
+                            The player navigates a wrapping
+                            environment while engaging enemy
+                            ships and avoiding gravitational
+                            hazards.
+                        </p>
+
+                    </article>
+
+                    <article class="content-card">
+
+                        <h3>Development Objectives</h3>
+
+                        <p>
+                            The project applies concepts from
+                            artificial intelligence and game
+                            physics to a playable game.
+                        </p>
+
+                        <ul class="detail-list">
+
+                            <li>Physics-based ship movement</li>
+                            <li>Multiple enemy AI behaviours</li>
+                            <li>Gravitational force simulation</li>
+                            <li>Toroidal world navigation</li>
+                            <li>Procedural enemy spawning</li>
+                            <li>Gameplay and scoring systems</li>
+
+                        </ul>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- IMPLEMENTED SYSTEMS -->
+
+        <section class="section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="section-label">
+                        Technical Implementation
+                    </p>
+
+                    <h2>Systems Implemented</h2>
+
+                </div>
+
+                <div class="system-grid">
+
+                    <article class="system-card">
+
+                        <span class="system-number">01</span>
+
+                        <h3>Physics-Based Movement</h3>
+
+                        <p>
+                            The player ship uses acceleration
+                            and velocity-based movement rather
+                            than directly translating its position
+                            in response to player input.
+                        </p>
+
+                        <p>
+                            Movement incorporates thrust,
+                            directional control and velocity limits.
+                        </p>
+
+                    </article>
+
+                    <article class="system-card">
+
+                        <span class="system-number">02</span>
+
+                        <h3>Gravity Wells</h3>
+
+                        <p>
+                            Environmental gravity wells apply
+                            distance-dependent forces to
+                            nearby objects.
+                        </p>
+
+                        <p>
+                            Players, enemies and projectiles
+                            can be affected by gravitational
+                            hazards during gameplay.
+                        </p>
+
+                    </article>
+
+                    <article class="system-card">
+
+                        <span class="system-number">03</span>
+
+                        <h3>Enemy Artificial Intelligence</h3>
+
+                        <p>
+                            Different enemy types use distinct
+                            movement and combat behaviours
+                            to create varied encounters.
+                        </p>
+
+                        <div class="tags">
+
+                            <span>Chaser</span>
+                            <span>Turret</span>
+                            <span>Interceptor</span>
+                            <span>Sentinel</span>
+
+                        </div>
+
+                    </article>
+
+                    <article class="system-card">
+
+                        <span class="system-number">04</span>
+
+                        <h3>Toroidal World</h3>
+
+                        <p>
+                            Objects crossing the playable
+                            world's boundaries reappear
+                            on the opposite side.
+                        </p>
+
+                        <p>
+                            World wrapping and duplicate visual
+                            representations support movement
+                            across the world boundaries.
+                        </p>
+
+                    </article>
+
+                    <article class="system-card">
+
+                        <span class="system-number">05</span>
+
+                        <h3>Procedural Spawning</h3>
+
+                        <p>
+                            Enemies are spawned dynamically
+                            within the playable area rather
+                            than relying entirely on fixed
+                            spawn locations.
+                        </p>
+
+                        <p>
+                            Spawn validation incorporates
+                            minimum spacing, off-screen placement
+                            and bounded placement attempts.
+                        </p>
+
+                    </article>
+
+                    <article class="system-card">
+
+                        <span class="system-number">06</span>
+
+                        <h3>Gameplay Systems</h3>
+
+                        <p>
+                            Supporting gameplay systems include
+                            projectile management, enemy damage,
+                            scoring, player feedback and
+                            user interface elements.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ENEMY AI BREAKDOWN -->
+
+        <section class="section alternate-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="section-label">
+                        Artificial Intelligence
+                    </p>
+
+                    <h2>Enemy Behaviours</h2>
+
+                </div>
+
+                <div class="system-grid">
+
+                    <article class="system-card">
+
+                        <h3>Chaser</h3>
+
+                        <p>
+                            Pursues the player using directional
+                            steering with controlled rotation.
+                            Chaser enemies also explore group
+                            movement using leader and follower
+                            relationships.
+                        </p>
+
+                        <div class="tags">
+
+                            <span>Seek</span>
+                            <span>Steering</span>
+                            <span>Formation Movement</span>
+
+                        </div>
+
+                    </article>
+
+                    <article class="system-card">
+
+                        <h3>Turret</h3>
+
+                        <p>
+                            Uses directional target tracking
+                            and independent weapon rotation
+                            to engage the player.
+                        </p>
+
+                        <div class="tags">
+
+                            <span>Target Tracking</span>
+                            <span>Rotation Control</span>
+
+                        </div>
+
+                    </article>
+
+                    <article class="system-card">
+
+                        <h3>Interceptor</h3>
+
+                        <p>
+                            A mobile enemy designed around
+                            intercepting and engaging
+                            the player during movement.
+                        </p>
+
+                        <div class="tags">
+
+                            <span>Interception</span>
+                            <span>Movement AI</span>
+
+                        </div>
+
+                    </article>
+
+                    <article class="system-card">
+
+                        <h3>Sentinel</h3>
+
+                        <p>
+                            An enemy with independently
+                            controlled weapon mounts that
+                            track targets and manage firing
+                            directions.
+                        </p>
+
+                        <div class="tags">
+
+                            <span>Weapon Tracking</span>
+                            <span>Independent Gun Mounts</span>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- DEVELOPMENT DETAILS -->
+
+        <section class="section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="section-label">
+                        Mathematics & Programming
+                    </p>
+
+                    <h2>Development Details</h2>
+
+                </div>
+
+                <article class="technical-section">
+
+                    <h3>Gravitational Force Simulation</h3>
+
+                    <p>
+                        Gravity wells use an inverse-square
+                        relationship to calculate gravitational
+                        influence based on the distance between
+                        an object and the gravity source.
+                    </p>
+
+                    <div class="formula-block">
+
+                        F = Gm₁m₂ / r²
+
+                    </div>
+
+                    <p>
+                        The resulting force is applied toward
+                        the gravity source. Practical limits
+                        on acceleration and velocity help
+                        maintain stable gameplay behaviour.
+                    </p>
+
+                </article>
+
+                <article class="technical-section">
+
+                    <h3>Toroidal Space</h3>
+
+                    <p>
+                        The playable world uses wrapping
+                        boundaries so that crossing an edge
+                        returns an object to the opposite side.
+                    </p>
+
+                    <p>
+                        This creates a continuous environment
+                        without requiring an infinitely large
+                        game world.
+                    </p>
+
+                    <div class="architecture-diagram">
+
+                        <div class="wrap-diagram">
+
+                            <span class="wrap-object left-object">
+                                &larr; Ship
+                            </span>
+
+                            <span class="wrap-object right-object">
+                                Ship &larr;
+                            </span>
+
+                            <span class="wrap-label">
+                                Playable World
+                            </span>
+
+                        </div>
+
+                        <p class="diagram-caption">
+                            Crossing a boundary places the object
+                            on the opposite side of the world.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="technical-section">
+
+                    <h3>Reusable Enemy Architecture</h3>
+
+                    <p>
+                        Enemy implementations share common
+                        functionality through a base enemy class
+                        while individual enemy types define
+                        their own movement and combat behaviour.
+                    </p>
+
+                    <div class="architecture-diagram">
+
+                        <div class="diagram-node">
+                            BaseEnemy
+                        </div>
+
+                        <div class="diagram-arrow">&darr;</div>
+
+                        <div class="diagram-row">
+
+                            <div class="diagram-node">Chaser</div>
+
+                            <div class="diagram-node">Turret</div>
+
+                            <div class="diagram-node">Interceptor</div>
+
+                            <div class="diagram-node">Sentinel</div>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- PROJECT GALLERY -->
+
+        <section class="section alternate-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2>Project Media</h2>
+
+                </div>
+
+                <div class="gallery-grid">
+
+                    <figure class="gallery-item">
+
+                        <div class="gallery-placeholder">
+                            Gameplay Screenshot
+                        </div>
+
+                        <figcaption>
+                            General gameplay and combat
+                        </figcaption>
+
+                    </figure>
+
+                    <figure class="gallery-item">
+
+                        <div class="gallery-placeholder">
+                            Enemy Formation Screenshot
+                        </div>
+
+                        <figcaption>
+                            Chaser group movement
+                        </figcaption>
+
+                    </figure>
+
+                    <figure class="gallery-item">
+
+                        <div class="gallery-placeholder">
+                            Gravity Well Screenshot
+                        </div>
+
+                        <figcaption>
+                            Gravitational gameplay hazards
+                        </figcaption>
+
+                    </figure>
+
+                    <figure class="gallery-item">
+
+                        <div class="gallery-placeholder">
+                            World Wrapping Screenshot
+                        </div>
+
+                        <figcaption>
+                            Toroidal world implementation
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PROJECT LINKS -->
+
+        <section class="section">
+
+            <div class="container section-heading">
+
+                <h2>Project Links</h2>
+
+                <p>
+                    Source code and playable build links
+                    will be added when available.
+                </p>
+
+                <div class="button-group">
+
+                    <a href="../projects.html"
+                       class="button button-secondary">
+                        View Other Projects
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <h3>Thomas Sheehan</h3>
+
+            <p>Gameplay Programmer | Systems Designer</p>
+
+            <div class="footer-links">
+
+                <a href="../projects.html">Projects</a>
+                <a href="../resume.html">Résumé</a>
+                <a href="../contact.html">Contact</a>
+
+            </div>
+
+            <p class="copyright">
+                &copy; 2026 Thomas Sheehan
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
