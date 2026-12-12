@@ -1420,3 +1420,42 @@ img {
     height: 50px;
     object-fit: contain;
 }
+
+/* ========================================
+   RESUME PAGE
+   ======================================== */
+
+.resume-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.resume-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 15px;
+
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 2px solid var(--accent);
+}
+
+.resume-viewer {
+    display: block;
+    width: 100%;
+    height: 1100px;
+    border: none;
+}
+
+@media (max-width: 600px) {
+    .resume-viewer {
+        height: 650px;
+    }
+
+    .resume-container {
+        padding: 5px;
+    }
+}
