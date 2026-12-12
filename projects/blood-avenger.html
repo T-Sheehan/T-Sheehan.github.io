@@ -7,13 +7,14 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <title>Thomas Sheehan | Game Programmer</title>
+    <meta name="description"
+          content="Blood Avenger technical case study - enemy AI, encounter management and combat systems developed by Thomas Sheehan.">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Blood Avenger | Thomas Sheehan</title>
 
-    <link rel="stylesheet" href="..css/style.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/webp"
+          href="../assets/images/logo.webp">
 </head>
 
 <body>
@@ -24,53 +25,55 @@
 
             <a class="site-logo" href="../index.html">
                 <img class="brand-logo"
-                    src="assets/images/logo.webp"
-                    alt="">
-
+                     src="../assets/images/logo.webp"
+                     alt="">
                 <span>Thomas Sheehan</span>
             </a>
 
             <div class="nav-links">
-
                 <a href="../index.html">Home</a>
+
+                <a class="active"
+                   href="../projects.html">Projects</a>
+
                 <a href="../about.html">About</a>
-                <a href="../projects.html" class="active">Projects</a>
-                <a href="../index.html#skills">Skills</a>
                 <a href="../resume.html">Résumé</a>
                 <a href="../contact.html">Contact</a>
-
             </div>
 
         </nav>
 
     </header>
 
+
     <main>
 
-        <!-- PROJECT TITLE -->
+        <!-- PROJECT HEADER -->
 
         <section class="page-hero">
 
             <div class="container">
 
-                <a href="../projects.html" class="back-link">
-                    &larr; All Projects
-                </a>
+                <div class="breadcrumb">
+                    <a href="../projects.html">Projects</a>
+                    / Blood Avenger
+                </div>
 
-                <p class="section-label">Capstone Project</p>
+                <div class="page-hero-content">
 
-                <h1>Blood Avenger</h1>
+                    <span class="section-label">
+                        Collaborative Capstone Project
+                    </span>
 
-                <p class="role-heading">
-                    AI & UI Programmer
-                </p>
+                    <h1>Blood Avenger</h1>
 
-                <div class="tags centered-tags">
-
-                    <span>Unreal Engine 5.6</span>
-                    <span>C++</span>
-                    <span>Team Project</span>
-                    <span>In Development</span>
+                    <p>
+                        Enemy AI Architecture
+                        <span class="accent-divider">|</span>
+                        Encounter Management
+                        <span class="accent-divider">|</span>
+                        Combat Systems
+                    </p>
 
                 </div>
 
@@ -78,38 +81,98 @@
 
         </section>
 
-        <!-- GAMEPLAY DEMONSTRATION -->
+
+        <!-- PROJECT MEDIA AND DETAILS -->
+
+        <section class="section-compact">
+
+            <div class="container project-detail-layout">
+
+                <div class="project-banner">
+
+                    <div class="project-media blood-avenger">
+
+                        <div class="project-media-label">
+                            <strong>Blood Avenger</strong>
+                            <span>Technical Case Study</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <dl class="project-facts">
+
+                    <div class="fact">
+                        <dt>My Role</dt>
+                        <dd>AI &amp; UI Programmer</dd>
+                    </div>
+
+                    <div class="fact">
+                        <dt>Engine</dt>
+                        <dd>Unreal Engine 5.6</dd>
+                    </div>
+
+                    <div class="fact">
+                        <dt>Programming Language</dt>
+                        <dd>C++</dd>
+                    </div>
+
+                    <div class="fact">
+                        <dt>Project Type</dt>
+                        <dd>Collaborative Capstone</dd>
+                    </div>
+
+                    <div class="fact">
+                        <dt>Year</dt>
+                        <dd>2026</dd>
+                    </div>
+
+                </dl>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECT OVERVIEW -->
 
         <section class="section">
 
             <div class="container">
 
                 <div class="section-heading">
-
-                    <p class="section-label">Demonstration</p>
-                    <h2>Gameplay</h2>
-
+                    <h2>Project Overview</h2>
                 </div>
 
-                <div class="demo-reel">
+                <p>
+                    Blood Avenger is a collaborative third-person
+                    action game developed as a capstone project
+                    at Toronto Film School.
+                </p>
 
-                    <div class="media-placeholder">
+                <p>
+                    My primary responsibilities involve the
+                    development of enemy artificial intelligence,
+                    combat coordination and supporting gameplay
+                    systems. My work focuses on producing enemy
+                    behaviours that operate within a structured
+                    and maintainable architecture.
+                </p>
 
-                        <span class="play-icon">&#9654;</span>
-
-                        <h3>Blood Avenger Gameplay</h3>
-
-                        <p>Gameplay footage coming soon</p>
-
-                    </div>
-
-                </div>
+                <p>
+                    The project also involves collaboration with
+                    other programmers and designers to integrate
+                    AI functionality with the game's wider
+                    combat and gameplay systems.
+                </p>
 
             </div>
 
         </section>
 
-        <!-- PROJECT OVERVIEW -->
+
+        <!-- TECHNICAL CONTRIBUTIONS -->
 
         <section class="section alternate-section">
 
@@ -117,75 +180,12 @@
 
                 <div class="section-heading">
 
-                    <h2>Project Overview</h2>
+                    <h2>Technical Contributions</h2>
 
-                </div>
-
-                <div class="overview-grid">
-
-                    <article class="content-card">
-
-                        <h3>The Project</h3>
-
-                        <p>
-                            Blood Avenger is a collaborative capstone
-                            project developed in Unreal Engine 5.
-                            The project focuses on melee combat
-                            and enemy encounters.
-                        </p>
-
-                        <p>
-                            Enemies are designed to behave as
-                            coordinated participants in combat,
-                            rather than independent characters
-                            that attack the player simultaneously.
-                        </p>
-
-                    </article>
-
-                    <article class="content-card">
-
-                        <h3>My Responsibilities</h3>
-
-                        <p>
-                            My primary responsibility is the
-                            development of enemy artificial
-                            intelligence and related combat
-                            coordination systems.
-                        </p>
-
-                        <ul class="detail-list">
-
-                            <li>Enemy AI architecture</li>
-                            <li>Behaviour Trees and Blackboard integration</li>
-                            <li>Encounter management</li>
-                            <li>Enemy lifecycle management</li>
-                            <li>Combat movement and decision-making</li>
-                            <li>User interface programming</li>
-
-                        </ul>
-
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- IMPLEMENTED SYSTEMS -->
-
-        <section class="section">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <p class="section-label">
-                        Technical Contributions
+                    <p>
+                        Selected systems and functionality
+                        I contributed to during development.
                     </p>
-
-                    <h2>Systems Implemented</h2>
 
                 </div>
 
@@ -193,124 +193,87 @@
 
                     <article class="system-card">
 
-                        <span class="system-number">01</span>
+                        <span class="system-index">01 / AI</span>
 
-                        <h3>Enemy Lifecycle Management</h3>
+                        <h3>Hierarchical State Machine</h3>
 
                         <p>
-                            The enemy lifecycle separates the
-                            high-level role of an enemy from its
-                            individual moment-to-moment decisions.
+                            Manages high-level enemy lifecycle
+                            states and determines which behaviour
+                            systems should be active during
+                            different stages of an encounter.
                         </p>
-
-                        <ul class="detail-list">
-
-                            <li>Standby</li>
-                            <li>Moving</li>
-                            <li>Active</li>
-                            <li>Dead</li>
-
-                        </ul>
 
                     </article>
 
                     <article class="system-card">
 
-                        <span class="system-number">02</span>
+                        <span class="system-index">02 / AI</span>
 
                         <h3>Behaviour Trees</h3>
 
                         <p>
-                            Behaviour Trees manage enemy
-                            decision-making within the
-                            assigned lifecycle role.
-                        </p>
-
-                        <p>
-                            Custom tasks and services connect
-                            the Behaviour Trees to the underlying
-                            C++ gameplay systems.
+                            Provides structured decision-making
+                            for enemy movement, combat behaviour
+                            and responses to changing conditions.
                         </p>
 
                     </article>
 
                     <article class="system-card">
 
-                        <span class="system-number">03</span>
+                        <span class="system-index">03 / Systems</span>
 
-                        <h3>Encounter Management</h3>
-
-                        <p>
-                            A centralized encounter manager
-                            coordinates enemies and controls
-                            how many can actively engage
-                            the player at one time.
-                        </p>
+                        <h3>Encounter Manager</h3>
 
                         <p>
-                            Active attacker assignments reduce
-                            overcrowding and improve the
-                            readability of enemy encounters.
+                            Coordinates enemy combat roles and
+                            controls the allocation of active
+                            attacker slots within an encounter.
                         </p>
 
                     </article>
 
                     <article class="system-card">
 
-                        <span class="system-number">04</span>
-
-                        <h3>Combat Decision-Making</h3>
-
-                        <p>
-                            Enemy decisions use contextual
-                            information such as target distance,
-                            line of sight, attack eligibility
-                            and encounter assignments.
-                        </p>
-
-                        <p>
-                            Combat context is communicated
-                            through Blackboard values.
-                        </p>
-
-                    </article>
-
-                    <article class="system-card">
-
-                        <span class="system-number">05</span>
+                        <span class="system-index">04 / Combat</span>
 
                         <h3>Modular Combat Components</h3>
 
                         <p>
-                            Combat-related functionality is
-                            separated into components to reduce
-                            the responsibilities of the AI controller.
-                        </p>
-
-                        <p>
-                            This allows individual systems such
-                            as combat movement and dodging to be
-                            developed and maintained independently.
+                            Separates combat movement, dodging
+                            and other AI functionality into
+                            dedicated components to improve
+                            organization and maintainability.
                         </p>
 
                     </article>
 
                     <article class="system-card">
 
-                        <span class="system-number">06</span>
+                        <span class="system-index">05 / Combat</span>
 
                         <h3>Damage Integration</h3>
 
                         <p>
-                            Enemy combat integrates with shared
-                            damage interfaces and character
-                            health and posture systems.
+                            Integrates enemy behaviour with
+                            shared combat interfaces, damage
+                            handling and combat team validation.
                         </p>
 
+                    </article>
+
+                    <article class="system-card">
+
+                        <span class="system-index">06 / Development</span>
+
+                        <h3>Debugging &amp; Integration</h3>
+
                         <p>
-                            Interface-based communication
-                            reduces direct dependencies between
-                            combat participants.
+                            Uses editor debugging tools, runtime
+                            logging and collaborative testing to
+                            identify and resolve problems across
+                            interconnected gameplay systems.
                         </p>
 
                     </article>
@@ -321,181 +284,210 @@
 
         </section>
 
-        <!-- DEVELOPMENT DETAILS -->
 
-        <section class="section alternate-section">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <p class="section-label">Architecture</p>
-
-                    <h2>Development Details</h2>
-
-                </div>
-
-                <article class="technical-section">
-
-                    <h3>Hybrid AI Architecture</h3>
-
-                    <p>
-                        The enemy AI originally relied on a state
-                        machine to manage its individual behaviours.
-                        As the AI became more complex, the
-                        architecture was separated into lifecycle
-                        management and Behaviour Tree decision-making.
-                    </p>
-
-                    <p>
-                        The lifecycle determines the enemy's
-                        current high-level role, while Behaviour
-                        Trees determine how the enemy behaves
-                        within that role.
-                    </p>
-
-                    <div class="architecture-diagram">
-
-                        <div class="diagram-node">
-                            Encounter Manager
-                        </div>
-
-                        <div class="diagram-arrow">&darr;</div>
-
-                        <div class="diagram-node">
-                            Enemy Lifecycle Management
-                        </div>
-
-                        <div class="diagram-arrow">&darr;</div>
-
-                        <div class="diagram-row">
-
-                            <div class="diagram-node">
-                                Standby<br>Behaviour Tree
-                            </div>
-
-                            <div class="diagram-node">
-                                Moving<br>Behaviour Tree
-                            </div>
-
-                            <div class="diagram-node">
-                                Active<br>Behaviour Tree
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </article>
-
-                <article class="technical-section">
-
-                    <h3>Active Attacker Coordination</h3>
-
-                    <p>
-                        Allowing every enemy to attack simultaneously
-                        can produce overcrowded and difficult-to-read
-                        combat encounters.
-                    </p>
-
-                    <p>
-                        The encounter manager addresses this by
-                        assigning a limited number of enemies
-                        to active combat roles while other enemies
-                        remain in standby or repositioning roles.
-                    </p>
-
-                    <p>
-                        The current test configuration limits
-                        active attacker assignments to two enemies.
-                    </p>
-
-                </article>
-
-                <article class="technical-section">
-
-                    <h3>Separation of Responsibilities</h3>
-
-                    <p>
-                        The AI architecture separates encounter
-                        coordination, lifecycle management,
-                        individual decision-making and combat
-                        functionality into distinct systems.
-                    </p>
-
-                    <p>
-                        This approach reduces dependencies,
-                        improves maintainability and makes
-                        individual systems easier to test
-                        and debug.
-                    </p>
-
-                </article>
-
-            </div>
-
-        </section>
-
-        <!-- PROJECT GALLERY -->
+        <!-- AI ARCHITECTURE -->
 
         <section class="section">
 
             <div class="container">
 
                 <div class="section-heading">
+                    <h2>Enemy AI Architecture</h2>
+                </div>
 
-                    <h2>Project Media</h2>
+                <p>
+                    The enemy architecture separates high-level
+                    lifecycle management from individual
+                    behaviour decisions.
+                </p>
 
+                <p>
+                    A hierarchical state machine determines the
+                    enemy's current role, while dedicated Behaviour
+                    Trees manage decisions associated with the
+                    relevant lifecycle state.
+                </p>
+
+                <div class="technical-diagram">
+
+                    <div class="diagram-node">Standby</div>
+                    <span class="diagram-arrow">&harr;</span>
+
+                    <div class="diagram-node">Moving</div>
+                    <span class="diagram-arrow">&harr;</span>
+
+                    <div class="diagram-node">Active</div>
+
+                </div>
+
+                <p class="diagram-caption">
+                    Simplified illustration of the three
+                    active lifecycle roles. Death is handled
+                    separately as a terminal lifecycle state.
+                    This is a conceptual overview, not a
+                    complete transition diagram.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- TECHNICAL CASE STUDIES -->
+
+        <section class="section alternate-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2>Challenges &amp; Solutions</h2>
+
+                    <p>
+                        Examples of technical problems addressed
+                        during development.
+                    </p>
+
+                </div>
+
+
+                <article class="case-study">
+
+                    <h3>Enemy Combat Coordination</h3>
+
+                    <h4>The Challenge</h4>
+
+                    <p>
+                        Allowing every enemy to independently
+                        engage the player can create overcrowded
+                        encounters and unpredictable combat
+                        behaviour.
+                    </p>
+
+                    <h4>The Implementation</h4>
+
+                    <p>
+                        An encounter management system allocates
+                        active attacker slots and coordinates
+                        enemies through different combat roles.
+                    </p>
+
+                    <h4>The Result</h4>
+
+                    <p>
+                        The system provides greater control over
+                        how many enemies engage the player within
+                        an encounter, while allowing other enemies
+                        to maintain supporting behaviours.
+                    </p>
+
+                </article>
+
+
+                <article class="case-study">
+
+                    <h3>Separating AI Responsibilities</h3>
+
+                    <h4>The Challenge</h4>
+
+                    <p>
+                        Combining every movement, lifecycle and
+                        combat decision into one state machine
+                        increases complexity as enemy functionality
+                        expands.
+                    </p>
+
+                    <h4>The Implementation</h4>
+
+                    <p>
+                        High-level lifecycle management was
+                        separated from detailed AI decisions.
+                        Behaviour Trees handle individual
+                        behaviours, while dedicated components
+                        provide specialized functionality.
+                    </p>
+
+                    <h4>The Result</h4>
+
+                    <p>
+                        The architecture provides clearer
+                        responsibilities between systems and
+                        a foundation for maintaining and
+                        extending enemy behaviours.
+                    </p>
+
+                </article>
+
+
+                <article class="case-study">
+
+                    <h3>Weapon Attachment Integration</h3>
+
+                    <h4>The Challenge</h4>
+
+                    <p>
+                        An existing Blueprint initialization
+                        process positioned attached weapons
+                        at the world origin instead of their
+                        intended character-relative locations.
+                    </p>
+
+                    <h4>The Implementation</h4>
+
+                    <p>
+                        The Blueprint initialization logic was
+                        corrected and the required weapon sockets
+                        were added to the character mesh.
+                    </p>
+
+                    <h4>The Result</h4>
+
+                    <p>
+                        Weapons could be positioned using their
+                        intended attachment sockets instead of
+                        being incorrectly repositioned by the
+                        original initialization logic.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!--
+        GAMEPLAY GALLERY
+
+        Uncomment this section when you have
+        actual gameplay screenshots.
+
+        <section class="section">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <h2>Gameplay &amp; Development</h2>
                 </div>
 
                 <div class="gallery-grid">
 
-                    <figure class="gallery-item">
-
-                        <div class="gallery-placeholder">
-                            Gameplay Screenshot
-                        </div>
-
+                    <figure>
+                        <img
+                            src="../assets/images/blood-avenger/gameplay-01.jpg"
+                            alt="Blood Avenger gameplay">
                         <figcaption>
-                            Enemy combat encounter
+                            Enemy combat encounter.
                         </figcaption>
-
                     </figure>
 
-                    <figure class="gallery-item">
-
-                        <div class="gallery-placeholder">
-                            Behaviour Tree Screenshot
-                        </div>
-
+                    <figure>
+                        <img
+                            src="../assets/images/blood-avenger/behaviour-tree.jpg"
+                            alt="Enemy Behaviour Tree in Unreal Engine">
                         <figcaption>
-                            Enemy decision-making architecture
+                            Enemy AI decision-making architecture.
                         </figcaption>
-
-                    </figure>
-
-                    <figure class="gallery-item">
-
-                        <div class="gallery-placeholder">
-                            Encounter Manager Screenshot
-                        </div>
-
-                        <figcaption>
-                            Active attacker coordination
-                        </figcaption>
-
-                    </figure>
-
-                    <figure class="gallery-item">
-
-                        <div class="gallery-placeholder">
-                            AI Debugging Screenshot
-                        </div>
-
-                        <figcaption>
-                            Enemy behaviour testing
-                        </figcaption>
-
                     </figure>
 
                 </div>
@@ -503,28 +495,23 @@
             </div>
 
         </section>
+        -->
 
-        <!-- PROJECT LINKS -->
 
-        <section class="section alternate-section">
+        <!-- PROJECT NAVIGATION -->
 
-            <div class="container section-heading">
+        <section class="section-compact">
 
-                <h2>Project Links</h2>
+            <div class="container project-navigation">
 
-                <p>
-                    Source code and playable build availability
-                    are subject to project permissions.
-                </p>
+                <a class="text-link" href="../projects.html">
+                    &larr; All Projects
+                </a>
 
-                <div class="button-group">
-
-                    <a href="../projects.html"
-                       class="button button-secondary">
-                        View Other Projects
-                    </a>
-
-                </div>
+                <a class="button button-secondary"
+                   href="zero-sector.html">
+                    Next Project: Zero Sector &rarr;
+                </a>
 
             </div>
 
@@ -532,30 +519,48 @@
 
     </main>
 
+
     <footer class="site-footer">
 
         <div class="container">
 
-            <h3>Thomas Sheehan</h3>
+            <div class="footer-layout">
 
-            <p>Gameplay Programmer <span class="accent-divider"></span>|</span> Systems Design</p>
+                <div>
+                    <div class="footer-name">Thomas Sheehan</div>
 
-            <div class="footer-links">
+                    <div class="footer-role">
+                        Gameplay Programmer | Systems Designer
+                    </div>
+                </div>
 
-                <a href="../projects.html">Projects</a>
-                <a href="../resume.html">Résumé</a>
-                <a href="../contact.html">Contact</a>
+                <div class="footer-links">
+
+                    <a href="../contact.html">
+                        Email
+                    </a>
+
+                    <a href="https://github.com/T-Sheehan"
+                       target="_blank" rel="noopener noreferrer">
+                        GitHub
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/tsheehan9677"
+                       target="_blank" rel="noopener noreferrer">
+                        LinkedIn
+                    </a>
+
+                </div>
 
             </div>
 
-            <p class="copyright">
-                &copy; 2026 Thomas Sheehan
-            </p>
+            <div class="copyright">
+                &copy; 2026 Thomas Sheehan.
+            </div>
 
         </div>
 
     </footer>
 
 </body>
-
 </html>

@@ -7,13 +7,14 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <title>Thomas Sheehan | Game Programmer</title>
+    <meta name="description"
+          content="Game development projects by Thomas Sheehan.">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Projects | Thomas Sheehan</title>
 
     <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/webp"
+          href="assets/images/logo.webp">
 </head>
 
 <body>
@@ -24,145 +25,168 @@
 
             <a class="site-logo" href="index.html">
                 <img class="brand-logo"
-                    src="assets/images/logo.webp"
-                    alt="">
-
+                     src="assets/images/logo.webp"
+                     alt="">
                 <span>Thomas Sheehan</span>
             </a>
 
             <div class="nav-links">
-
                 <a href="index.html">Home</a>
+
+                <a class="active" aria-current="page"
+                   href="projects.html">Projects</a>
+
                 <a href="about.html">About</a>
-                <a href="projects.html" class="active">Projects</a>
-                <a href="index.html#skills">Skills</a>
                 <a href="resume.html">Résumé</a>
                 <a href="contact.html">Contact</a>
-
             </div>
 
         </nav>
 
     </header>
 
+
     <main>
 
         <section class="page-hero">
 
-            <div class="container">
+            <div class="container page-hero-content">
 
-                <p class="section-label">Portfolio</p>
+                <span class="section-label">
+                    Portfolio
+                </span>
 
-                <h1>My Projects</h1>
+                <h1>Projects</h1>
 
                 <p>
-                    A collection of my game development projects,
-                    technical implementations and programming work.
+                    A collection of my game development work,
+                    showcasing gameplay programming, artificial
+                    intelligence and technical systems design.
                 </p>
 
             </div>
 
         </section>
 
+
         <section class="section">
 
-            <div class="container project-grid">
+            <div class="container">
 
-                <!-- BLOOD AVENGER -->
+                <div class="section-heading">
+                    <h2>Game Development</h2>
+                </div>
 
-                <article class="project-card">
+                <div class="project-grid">
 
-                    <a href="projects/blood-avenger.html"
-                       class="project-media blood-avenger">
 
-                        <span>Blood Avenger</span>
+                    <!-- BLOOD AVENGER -->
 
-                    </a>
+                    <article class="project-card">
 
-                    <div class="project-content">
+                        <a class="project-media blood-avenger"
+                           href="projects/blood-avenger.html"
+                           aria-label="View Blood Avenger">
 
-                        <p class="project-category">
-                            Unreal Engine 5 | C++
-                        </p>
+                            <div class="project-media-label">
+                                <strong>Blood Avenger</strong>
+                                <span>Unreal Engine 5 | C++</span>
+                            </div>
 
-                        <h3>Blood Avenger</h3>
+                        </a>
 
-                        <p class="project-role">
-                            AI & UI Programmer | Capstone
-                        </p>
+                        <div class="project-content">
 
-                        <p>
-                            A collaborative melee combat game.
-                            My work focuses on enemy AI,
-                            behaviour trees, combat coordination,
-                            encounter management and UI systems.
-                        </p>
+                            <span class="project-category">
+                                Collaborative Capstone Project
+                            </span>
 
-                        <div class="tags">
+                            <h2>Blood Avenger</h2>
 
-                            <span>Behaviour Trees</span>
-                            <span>Combat AI</span>
-                            <span>State Machines</span>
-                            <span>Encounter Management</span>
+                            <p class="project-role">
+                                AI &amp; UI Programmer | 2026
+                            </p>
+
+                            <p class="project-description">
+                                A third-person action game with
+                                coordinated enemy encounters.
+                                My primary contributions focus
+                                on AI architecture, enemy combat
+                                behaviour and supporting systems.
+                            </p>
+
+                            <div class="tags">
+                                <span>Unreal Engine 5</span>
+                                <span>C++</span>
+                                <span>Enemy AI</span>
+                                <span>Behaviour Trees</span>
+                                <span>State Machines</span>
+                                <span>Combat Systems</span>
+                            </div>
+
+                            <a class="project-link"
+                               href="projects/blood-avenger.html">
+                                View Case Study &rarr;
+                            </a>
 
                         </div>
 
-                        <a href="projects/blood-avenger.html"
-                           class="project-link">
-                            View Project &rarr;
+                    </article>
+
+
+                    <!-- ZERO SECTOR -->
+
+                    <article class="project-card">
+
+                        <a class="project-media zero-sector"
+                           href="projects/zero-sector.html"
+                           aria-label="View Zero Sector">
+
+                            <div class="project-media-label">
+                                <strong>Zero Sector</strong>
+                                <span>Unity | C#</span>
+                            </div>
+
                         </a>
 
-                    </div>
+                        <div class="project-content">
 
-                </article>
+                            <span class="project-category">
+                                Individual Project
+                            </span>
 
-                <!-- ZERO SECTOR -->
+                            <h2>Zero Sector</h2>
 
-                <article class="project-card">
+                            <p class="project-role">
+                                Game Programmer | 2026
+                            </p>
 
-                    <a href="projects/zero-sector.html"
-                       class="project-media zero-sector">
+                            <p class="project-description">
+                                A physics-driven arcade space shooter
+                                featuring momentum-based movement,
+                                gravitational forces, distinct enemy
+                                behaviours and a toroidal game world.
+                            </p>
 
-                        <span>Zero Sector</span>
+                            <div class="tags">
+                                <span>Unity</span>
+                                <span>C#</span>
+                                <span>Physics</span>
+                                <span>Steering Behaviours</span>
+                                <span>World Wrapping</span>
+                                <span>Gameplay Systems</span>
+                            </div>
 
-                    </a>
-
-                    <div class="project-content">
-
-                        <p class="project-category">
-                            Unity | C#
-                        </p>
-
-                        <h3>Zero Sector</h3>
-
-                        <p class="project-role">
-                            Game Programmer | Academic Project
-                        </p>
-
-                        <p>
-                            A Bosconian-inspired arcade space shooter
-                            featuring physics-based movement,
-                            gravitational hazards, multiple enemy
-                            AI behaviours and a toroidal world.
-                        </p>
-
-                        <div class="tags">
-
-                            <span>Steering Behaviours</span>
-                            <span>Physics Simulation</span>
-                            <span>Procedural Spawning</span>
-                            <span>Gameplay Systems</span>
+                            <a class="project-link"
+                               href="projects/zero-sector.html">
+                                View Case Study &rarr;
+                            </a>
 
                         </div>
 
-                        <a href="projects/zero-sector.html"
-                           class="project-link">
-                            View Project &rarr;
-                        </a>
+                    </article>
 
-                    </div>
-
-                </article>
+                </div>
 
             </div>
 
@@ -170,30 +194,48 @@
 
     </main>
 
+
     <footer class="site-footer">
 
         <div class="container">
 
-            <h3>Thomas Sheehan</h3>
+            <div class="footer-layout">
 
-            <p>Gameplay Programmer <span class="accent-divider">|</span> Systems Design</p>
+                <div>
+                    <div class="footer-name">Thomas Sheehan</div>
 
-            <div class="footer-links">
+                    <div class="footer-role">
+                        Gameplay Programmer | Systems Designer
+                    </div>
+                </div>
 
-                <a href="about.html">About</a>
-                <a href="resume.html">Résumé</a>
-                <a href="contact.html">Contact</a>
+                <div class="footer-links">
+
+                    <a href="contact.html">
+                        Email
+                    </a>
+
+                    <a href="https://github.com/T-Sheehan"
+                       target="_blank" rel="noopener noreferrer">
+                        GitHub
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/tsheehan9677"
+                       target="_blank" rel="noopener noreferrer">
+                        LinkedIn
+                    </a>
+
+                </div>
 
             </div>
 
-            <p class="copyright">
-                &copy; 2026 Thomas Sheehan
-            </p>
+            <div class="copyright">
+                &copy; 2026 Thomas Sheehan.
+            </div>
 
         </div>
 
     </footer>
 
 </body>
-
 </html>

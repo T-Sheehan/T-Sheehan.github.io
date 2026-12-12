@@ -7,13 +7,14 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <title>Thomas Sheehan | Game Programmer</title>
+    <meta name="description"
+          content="About Thomas Sheehan, gameplay programmer and systems designer.">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>About | Thomas Sheehan</title>
 
     <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/webp"
+          href="assets/images/logo.webp">
 </head>
 
 <body>
@@ -24,40 +25,48 @@
 
             <a class="site-logo" href="index.html">
                 <img class="brand-logo"
-                    src="assets/images/logo.webp"
-                    alt="">
-
+                     src="assets/images/logo.webp"
+                     alt="">
                 <span>Thomas Sheehan</span>
             </a>
 
             <div class="nav-links">
-
                 <a href="index.html">Home</a>
-                <a href="about.html" class="active">About</a>
                 <a href="projects.html">Projects</a>
-                <a href="index.html#skills">Skills</a>
+
+                <a class="active" aria-current="page"
+                   href="about.html">About</a>
+
                 <a href="resume.html">Résumé</a>
                 <a href="contact.html">Contact</a>
-
             </div>
 
         </nav>
 
     </header>
 
+
     <main>
 
         <section class="page-hero">
 
-            <div class="container">
+            <div class="container page-hero-content">
 
-                <p class="section-label">Background</p>
+                <span class="section-label">
+                    Personal Introduction
+                </span>
 
                 <h1>About Me</h1>
+
+                <p>
+                    My background, development philosophy
+                    and technical interests.
+                </p>
 
             </div>
 
         </section>
+
 
         <!-- BIOGRAPHY -->
 
@@ -67,7 +76,8 @@
 
                 <div class="profile-image">
 
-                    <span>Profile Photo</span>
+                    <img src="assets/images/profile.webp"
+                         alt="Thomas Sheehan's personal brand mascot">
 
                 </div>
 
@@ -75,47 +85,52 @@
 
                     <h2>Thomas Sheehan</h2>
 
-                    <p class="role-heading">
-                        Gameplay Programmer <span class="accent-divider">|</span> Systems Design
+                    <p class="hero-role">
+                        Gameplay Programmer
+                        <span class="accent-divider">|</span>
+                        Systems Designer
                     </p>
 
                     <p>
-                        I'm a game programming student at Toronto
-                        Film School with a particular interest in
-                        artificial intelligence, gameplay programming
-                        and systems design.
+                        I am a Video Game Design and Development
+                        student at Toronto Film School with a
+                        focus on gameplay programming, artificial
+                        intelligence and systems design.
                     </p>
 
                     <p>
-                        My primary programming languages are C++
-                        and C#, which I use to develop games in
-                        Unreal Engine and Unity.
+                        I am particularly interested in developing
+                        modular gameplay systems that are easy
+                        to maintain, expand and integrate with
+                        other areas of a game.
                     </p>
 
                     <p>
-                        I enjoy developing gameplay systems,
-                        designing intelligent enemy behaviours
-                        and solving technical problems. I am
-                        particularly interested in creating modular
-                        and reusable systems that can be expanded
-                        throughout development.
+                        My experience includes developing projects
+                        in both Unreal Engine and Unity, working
+                        with C++ and C# to implement enemy AI,
+                        gameplay mechanics, physics simulation
+                        and supporting game systems.
                     </p>
 
                     <p>
-                        My current projects explore combat AI,
-                        encounter management, steering behaviours,
-                        physics simulation and gameplay architecture.
+                        Through independent and collaborative
+                        projects, I continue to develop my
+                        understanding of software architecture,
+                        technical problem-solving and the
+                        relationship between programming and
+                        game design.
                     </p>
 
-                    <div class="button-group left-aligned">
+                    <div class="button-group">
 
-                        <a href="projects.html"
-                           class="button button-primary">
-                            View My Projects
+                        <a class="button button-primary"
+                           href="projects.html">
+                            View My Work
                         </a>
 
-                        <a href="resume.html"
-                           class="button button-secondary">
+                        <a class="button button-secondary"
+                           href="resume.html">
                             View Résumé
                         </a>
 
@@ -127,6 +142,7 @@
 
         </section>
 
+
         <!-- EDUCATION -->
 
         <section class="section alternate-section">
@@ -134,25 +150,30 @@
             <div class="container">
 
                 <div class="section-heading">
-
-                    <p class="section-label">Education</p>
-                    <h2>Academic Background</h2>
-
+                    <h2>Education</h2>
                 </div>
 
                 <article class="content-card">
 
+                    <span class="section-label">
+                        Current Education
+                    </span>
+
                     <h3>Toronto Film School</h3>
 
-                    <p class="role-heading">
-                        Game Design & Development
+                    <p class="metadata">
+                        Video Game Design &amp; Development Diploma
+                    </p>
+
+                    <p class="metadata">
+                        2026 – Present
                     </p>
 
                     <p>
-                        Studies focused on game programming,
+                        Coursework includes gameplay programming,
                         artificial intelligence, game physics,
-                        gameplay design, software architecture
-                        and collaborative game development.
+                        software development, game design and
+                        collaborative production.
                     </p>
 
                 </article>
@@ -161,7 +182,8 @@
 
         </section>
 
-        <!-- SKILLS -->
+
+        <!-- DEVELOPMENT PHILOSOPHY -->
 
         <section class="section">
 
@@ -169,88 +191,130 @@
 
                 <div class="section-heading">
 
-                    <p class="section-label">Capabilities</p>
-                    <h2>Skills Overview</h2>
+                    <h2>Development Philosophy</h2>
+
+                    <p>
+                        The principles that influence how I
+                        approach game programming.
+                    </p>
 
                 </div>
 
-                <div class="skills-grid">
+                <div class="system-grid">
 
-                    <article class="skill-card">
+                    <article class="system-card">
 
-                        <h3>Programming</h3>
+                        <span class="system-index">01 /</span>
 
-                        <div class="tags">
-                            <span>C++</span>
-                            <span>C#</span>
-                            <span>Object-Oriented Programming</span>
-                            <span>Design Patterns</span>
-                        </div>
+                        <h3>Modular Architecture</h3>
 
-                    </article>
-
-                    <article class="skill-card">
-
-                        <h3>Game Engines</h3>
-
-                        <div class="tags">
-                            <span>Unreal Engine 5</span>
-                            <span>Unity</span>
-                        </div>
+                        <p>
+                            I aim to separate functionality into
+                            manageable components that can be
+                            maintained, reused and expanded
+                            independently.
+                        </p>
 
                     </article>
 
-                    <article class="skill-card">
+                    <article class="system-card">
 
-                        <h3>Artificial Intelligence</h3>
+                        <span class="system-index">02 /</span>
 
-                        <div class="tags">
-                            <span>Behaviour Trees</span>
-                            <span>State Machines</span>
-                            <span>Steering Behaviours</span>
-                            <span>Pathfinding</span>
-                        </div>
+                        <h3>Purposeful Gameplay</h3>
 
-                    </article>
-
-                    <article class="skill-card">
-
-                        <h3>Gameplay Systems</h3>
-
-                        <div class="tags">
-                            <span>Systems Design</span>
-                            <span>Combat Systems</span>
-                            <span>Physics Simulation</span>
-                            <span>Procedural Spawning</span>
-                        </div>
+                        <p>
+                            Technical systems should support the
+                            intended player experience rather
+                            than exist solely for their
+                            complexity.
+                        </p>
 
                     </article>
 
-                    <article class="skill-card">
+                    <article class="system-card">
 
-                        <h3>Development Tools</h3>
+                        <span class="system-index">03 /</span>
 
-                        <div class="tags">
-                            <span>Visual Studio</span>
-                            <span>Git</span>
-                            <span>GitHub</span>
-                            <span>Git LFS</span>
-                        </div>
+                        <h3>Problem-Solving</h3>
+
+                        <p>
+                            I approach technical challenges by
+                            identifying their underlying causes,
+                            testing solutions and refining
+                            implementations through iteration.
+                        </p>
+
+                    </article>
+
+                    <article class="system-card">
+
+                        <span class="system-index">04 /</span>
+
+                        <h3>Continuous Learning</h3>
+
+                        <p>
+                            I value developing a deeper
+                            understanding of programming
+                            fundamentals and applying new
+                            knowledge to practical development
+                            challenges.
+                        </p>
 
                     </article>
 
-                    <article class="skill-card">
+                </div>
 
-                        <h3>Software Development</h3>
+            </div>
 
-                        <div class="tags">
-                            <span>Debugging</span>
-                            <span>Testing</span>
-                            <span>Modular Architecture</span>
-                            <span>Version Control</span>
-                        </div>
+        </section>
 
-                    </article>
+
+        <!-- PERSONAL BRAND -->
+
+        <section class="section alternate-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <h2>Damwright Studios</h2>
+                </div>
+
+                <div class="about-layout">
+
+                    <div class="profile-image">
+
+                        <img src="assets/images/logo.webp"
+                             alt="Damwright Studios beaver mascot">
+
+                    </div>
+
+                    <div class="about-content">
+
+                        <h2>Built with purpose. Designed to play.</h2>
+
+                        <p>
+                            Damwright Studios is my proposed
+                            future independent development
+                            identity.
+                        </p>
+
+                        <p>
+                            The name combines the resourcefulness
+                            of a beaver with the craftsmanship
+                            associated with a wright, representing
+                            the process of building functional
+                            systems through creativity,
+                            planning and technical skill.
+                        </p>
+
+                        <p>
+                            The visual identity reflects my
+                            interests in modularity, structure
+                            and thoughtful game development.
+                        </p>
+
+                    </div>
 
                 </div>
 
@@ -260,29 +324,48 @@
 
     </main>
 
+
     <footer class="site-footer">
 
         <div class="container">
 
-            <h3>Thomas Sheehan</h3>
-            <p>Gameplay Programmer <span class="accent-divider">|</span> Systems Design</p>
+            <div class="footer-layout">
 
-            <div class="footer-links">
+                <div>
+                    <div class="footer-name">Thomas Sheehan</div>
 
-                <a href="projects.html">Projects</a>
-                <a href="resume.html">Résumé</a>
-                <a href="contact.html">Contact</a>
+                    <div class="footer-role">
+                        Gameplay Programmer | Systems Designer
+                    </div>
+                </div>
+
+                <div class="footer-links">
+
+                    <a href="contact.html">
+                        Email
+                    </a>
+
+                    <a href="https://github.com/T-Sheehan"
+                       target="_blank" rel="noopener noreferrer">
+                        GitHub
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/tsheehan9677"
+                       target="_blank" rel="noopener noreferrer">
+                        LinkedIn
+                    </a>
+
+                </div>
 
             </div>
 
-            <p class="copyright">
-                &copy; 2026 Thomas Sheehan
-            </p>
+            <div class="copyright">
+                &copy; 2026 Thomas Sheehan.
+            </div>
 
         </div>
 
     </footer>
 
 </body>
-
 </html>
