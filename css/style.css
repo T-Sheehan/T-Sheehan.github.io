@@ -602,6 +602,8 @@ strong {
     overflow: hidden;
 }
 
+/* Blood Avenger */
+
 .project-media.blood-avenger {
     background-image:
         linear-gradient(
@@ -612,6 +614,8 @@ strong {
         url("../assets/images/blood-avenger/thumbnail.jpg");
 }
 
+/* Zero Sector */
+
 .project-media.zero-sector {
     background-image:
         linear-gradient(
@@ -620,6 +624,31 @@ strong {
             rgba(0, 0, 0, 0.05) 70%
         ),
         url("../assets/images/zero-sector/thumbnail.jpg");
+}
+
+/* STONE SKIPPER */
+
+.project-media.stone-skipper {
+    background-image:
+        linear-gradient(
+            to top,
+            rgba(0, 0, 0, 0.85),
+            rgba(0, 0, 0, 0.05) 70%
+        ),
+        url("../assets/images/stone-skipper/thumbnail.jpg");
+}
+
+
+/* DEADLINE */
+
+.project-media.deadline {
+    background-image:
+        linear-gradient(
+            to top,
+            rgba(0, 0, 0, 0.85),
+            rgba(0, 0, 0, 0.05) 70%
+        ),
+        url("../assets/images/deadline/thumbnail.jpg");
 }
 
 .project-media-label {
