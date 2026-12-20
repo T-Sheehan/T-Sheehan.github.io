@@ -1,7 +1,6 @@
-
 /* =========================================================
-   DAMWRIGHT STUDIOS
-   Thomas Sheehan - Portfolio
+   THOMAS SHEEHAN
+   Game Programming Portfolio
    ========================================================= */
 
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
@@ -602,55 +601,6 @@ strong {
     overflow: hidden;
 }
 
-/* Blood Avenger */
-
-.project-media.blood-avenger {
-    background-image:
-        linear-gradient(
-            to top,
-            rgba(0, 0, 0, 0.85),
-            rgba(0, 0, 0, 0.05) 70%
-        ),
-        url("../assets/images/blood-avenger/thumbnail.jpg");
-}
-
-/* Zero Sector */
-
-.project-media.zero-sector {
-    background-image:
-        linear-gradient(
-            to top,
-            rgba(0, 0, 0, 0.85),
-            rgba(0, 0, 0, 0.05) 70%
-        ),
-        url("../assets/images/zero-sector/thumbnail.jpg");
-}
-
-/* STONE SKIPPER */
-
-.project-media.stone-skipper {
-    background-image:
-        linear-gradient(
-            to top,
-            rgba(0, 0, 0, 0.85),
-            rgba(0, 0, 0, 0.05) 70%
-        ),
-        url("../assets/images/stone-skipper/thumbnail.jpg");
-}
-
-
-/* DEADLINE */
-
-.project-media.deadline {
-    background-image:
-        linear-gradient(
-            to top,
-            rgba(0, 0, 0, 0.85),
-            rgba(0, 0, 0, 0.05) 70%
-        ),
-        url("../assets/images/deadline/thumbnail.jpg");
-}
-
 .project-media-label {
     padding: 22px;
 
@@ -885,15 +835,6 @@ strong {
 
     align-items: start;
     gap: 30px;
-}
-
-.project-banner {
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-}
-
-.project-banner .project-media {
-    border-bottom: none;
 }
 
 .project-facts {
@@ -1705,4 +1646,18 @@ strong {
 
 .project-video-caption a:hover {
     color: var(--text-primary);
+}
+
+.project-media[data-thumbnail] {
+    background-image:
+        linear-gradient(
+            to top,
+            rgba(0, 0, 0, 0.85),
+            rgba(0, 0, 0, 0.05) 70%
+        ),
+        var(--project-thumbnail);
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }

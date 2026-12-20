@@ -1,136 +1,56 @@
+---
+layout: default
+title: Projects
+nav: projects
+description: Game development projects by Thomas Sheehan.
+---
 
-<!DOCTYPE html>
-<html lang="en">
+<section class="page-hero">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <div class="container page-hero-content">
 
-    <meta name="description"
-          content="Game development projects by Thomas Sheehan.">
+        <span class="section-label">
 
-    <title>Projects | Thomas Sheehan</title>
+            Portfolio
 
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" type="image/webp"
-          href="assets/images/logo.webp">
-</head>
+        </span>
 
-<body>
+        <h1>Projects</h1>
 
-    <header class="site-header">
+        <p>
 
-        <nav class="navigation container">
+            A collection of my game development work,
+            showcasing gameplay programming, artificial
+            intelligence and technical systems design.
 
-            <a class="site-logo" href="index.html">
-                <img class="brand-logo"
-                     src="assets/images/logo.webp"
-                     alt="">
-                <span>Thomas Sheehan</span>
-            </a>
+        </p>
 
-            <div class="nav-links">
-                <a href="index.html">Home</a>
+    </div>
 
-                <a class="active" aria-current="page"
-                   href="projects.html">Projects</a>
-
-                <a href="about.html">About</a>
-                <a href="resume.html">Résumé</a>
-                <a href="contact.html">Contact</a>
-            </div>
-
-        </nav>
-
-    </header>
+</section>
 
 
-    <main>
+<section class="section">
 
-        <section class="page-hero">
+    <div class="container">
 
-            <div class="container page-hero-content">
+        <div class="section-heading">
 
-                <span class="section-label">
-                    Portfolio
-                </span>
-
-                <h1>Projects</h1>
-
-                <p>
-                    A collection of my game development work,
-                    showcasing gameplay programming, artificial
-                    intelligence and technical systems design.
-                </p>
-
-            </div>
-
-        </section>
-
-
-        <section class="section">
-
-            <div class="container">
-
-                <div class="section-heading">
-                    <h2>Game Development</h2>
-                </div>
-
-                <div class="project-grid" id="all-projects-grid">
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <footer class="site-footer">
-
-        <div class="container">
-
-            <div class="footer-layout">
-
-                <div>
-                    <div class="footer-name">Thomas Sheehan</div>
-
-                    <div class="footer-role">
-                        Gameplay Programmer | Systems Designer
-                    </div>
-                </div>
-
-                <div class="footer-links">
-
-                    <a href="contact.html">
-                        Email
-                    </a>
-
-                    <a href="https://github.com/T-Sheehan"
-                       target="_blank" rel="noopener noreferrer">
-                        GitHub
-                    </a>
-
-                    <a href="https://www.linkedin.com/in/tsheehan9677"
-                       target="_blank" rel="noopener noreferrer">
-                        LinkedIn
-                    </a>
-
-                </div>
-
-            </div>
-
-            <div class="copyright">
-                &copy; 2026 Thomas Sheehan.
-            </div>
+            <h2>Game Development</h2>
 
         </div>
 
-    </footer>
+        <div class="project-grid">
 
-    <script src="js/projects.js"></script>
-    <script src="js/project-renderer.js"></script>
+            {% for project_id in site.data.projects.order %}
 
-</body>
-</html>
+                {% include project-card.html
+                    id=project_id %}
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>

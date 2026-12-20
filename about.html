@@ -1,318 +1,235 @@
+---
+layout: default
+title: About
+nav: about
+description: My background, development philosophy and technical interests.
+---
 
-<!DOCTYPE html>
-<html lang="en">
+<!-- PAGE HEADER -->
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+<section class="page-hero">
 
-    <meta name="description"
-          content="About Thomas Sheehan, gameplay programmer and systems designer.">
+    <div class="container page-hero-content">
 
-    <title>About | Thomas Sheehan</title>
+        <span class="section-label">
+            Personal Introduction
+        </span>
 
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" type="image/webp"
-          href="assets/images/logo.webp">
-</head>
+        <h1>About Me</h1>
 
-<body>
+        <p>
+            My background, development philosophy
+            and technical interests.
+        </p>
 
-    <header class="site-header">
+    </div>
 
-        <nav class="navigation container">
+</section>
 
-            <a class="site-logo" href="index.html">
-                <img class="brand-logo"
-                     src="assets/images/logo.webp"
-                     alt="">
-                <span>Thomas Sheehan</span>
-            </a>
 
-            <div class="nav-links">
-                <a href="index.html">Home</a>
-                <a href="projects.html">Projects</a>
+<!-- BIOGRAPHY -->
 
-                <a class="active" aria-current="page"
-                   href="about.html">About</a>
+<section class="section">
 
-                <a href="resume.html">Résumé</a>
-                <a href="contact.html">Contact</a>
-            </div>
+    <div class="container about-layout">
 
-        </nav>
+        <div class="profile-image">
 
-    </header>
+            <img src="{{ site.portfolio.profile_image | relative_url }}"
+                 alt="{{ site.title }}'s profile image">
 
+        </div>
 
-    <main>
+        <div class="about-content">
 
-        <section class="page-hero">
+            <h2>{{ site.title }}</h2>
 
-            <div class="container page-hero-content">
+            <p class="hero-role">
 
-                <span class="section-label">
-                    Personal Introduction
-                </span>
+                {{ site.portfolio.role_primary }}
 
-                <h1>About Me</h1>
+                <span class="accent-divider">|</span>
 
-                <p>
-                    My background, development philosophy
-                    and technical interests.
-                </p>
+                {{ site.portfolio.role_secondary }}
 
-            </div>
+            </p>
 
-        </section>
+            <p>
+                I am a Video Game Design and Development
+                student at Toronto Film School with a
+                focus on gameplay programming, artificial
+                intelligence and systems design.
+            </p>
 
+            <p>
+                I am particularly interested in developing
+                modular gameplay systems that are easy
+                to maintain, expand and integrate with
+                other areas of a game.
+            </p>
 
-        <!-- BIOGRAPHY -->
+            <p>
+                My experience includes developing projects
+                in both Unreal Engine and Unity, working
+                with C++ and C# to implement enemy AI,
+                gameplay mechanics, physics simulation
+                and supporting game systems.
+            </p>
 
-        <section class="section">
+            <p>
+                Through independent and collaborative
+                projects, I continue to develop my
+                understanding of software architecture,
+                technical problem-solving and the
+                relationship between programming and
+                game design.
+            </p>
 
-            <div class="container about-layout">
+            <div class="button-group">
 
-                <div class="profile-image">
+                <a class="button button-primary"
+                   href="{{ '/projects.html' | relative_url }}">
 
-                    <img src="assets/images/profile.webp"
-                         alt="Thomas Sheehan's personal brand mascot">
+                    View My Work
 
-                </div>
+                </a>
 
-                <div class="about-content">
+                <a class="button button-secondary"
+                   href="{{ '/resume.html' | relative_url }}">
 
-                    <h2>Thomas Sheehan</h2>
+                    View Résumé
 
-                    <p class="hero-role">
-                        Gameplay Programmer
-                        <span class="accent-divider">|</span>
-                        Systems Designer
-                    </p>
+                </a>
 
-                    <p>
-                        I am a Video Game Design and Development
-                        student at Toronto Film School with a
-                        focus on gameplay programming, artificial
-                        intelligence and systems design.
-                    </p>
-
-                    <p>
-                        I am particularly interested in developing
-                        modular gameplay systems that are easy
-                        to maintain, expand and integrate with
-                        other areas of a game.
-                    </p>
-
-                    <p>
-                        My experience includes developing projects
-                        in both Unreal Engine and Unity, working
-                        with C++ and C# to implement enemy AI,
-                        gameplay mechanics, physics simulation
-                        and supporting game systems.
-                    </p>
-
-                    <p>
-                        Through independent and collaborative
-                        projects, I continue to develop my
-                        understanding of software architecture,
-                        technical problem-solving and the
-                        relationship between programming and
-                        game design.
-                    </p>
-
-                    <div class="button-group">
-
-                        <a class="button button-primary"
-                           href="projects.html">
-                            View My Work
-                        </a>
-
-                        <a class="button button-secondary"
-                           href="resume.html">
-                            View Résumé
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- EDUCATION -->
-
-        <section class="section alternate-section">
-
-            <div class="container">
-
-                <div class="section-heading">
-                    <h2>Education</h2>
-                </div>
-
-                <article class="content-card">
-
-                    <span class="section-label">
-                        Current Education
-                    </span>
-
-                    <h3>Toronto Film School</h3>
-
-                    <p class="metadata">
-                        Video Game Design &amp; Development Diploma
-                    </p>
-
-                    <p class="metadata">
-                        2026 – Present
-                    </p>
-
-                    <p>
-                        Coursework includes gameplay programming,
-                        artificial intelligence, game physics,
-                        software development, game design and
-                        collaborative production.
-                    </p>
-
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- DEVELOPMENT PHILOSOPHY -->
-
-        <section class="section">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <h2>Development Philosophy</h2>
-
-                    <p>
-                        The principles that influence how I
-                        approach game programming.
-                    </p>
-
-                </div>
-
-                <div class="system-grid">
-
-                    <article class="system-card">
-
-                        <span class="system-index">01 /</span>
-
-                        <h3>Modular Architecture</h3>
-
-                        <p>
-                            I aim to separate functionality into
-                            manageable components that can be
-                            maintained, reused and expanded
-                            independently.
-                        </p>
-
-                    </article>
-
-                    <article class="system-card">
-
-                        <span class="system-index">02 /</span>
-
-                        <h3>Purposeful Gameplay</h3>
-
-                        <p>
-                            Technical systems should support the
-                            intended player experience rather
-                            than exist solely for their
-                            complexity.
-                        </p>
-
-                    </article>
-
-                    <article class="system-card">
-
-                        <span class="system-index">03 /</span>
-
-                        <h3>Problem-Solving</h3>
-
-                        <p>
-                            I approach technical challenges by
-                            identifying their underlying causes,
-                            testing solutions and refining
-                            implementations through iteration.
-                        </p>
-
-                    </article>
-
-                    <article class="system-card">
-
-                        <span class="system-index">04 /</span>
-
-                        <h3>Continuous Learning</h3>
-
-                        <p>
-                            I value developing a deeper
-                            understanding of programming
-                            fundamentals and applying new
-                            knowledge to practical development
-                            challenges.
-                        </p>
-
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <footer class="site-footer">
-
-        <div class="container">
-
-            <div class="footer-layout">
-
-                <div>
-                    <div class="footer-name">Thomas Sheehan</div>
-
-                    <div class="footer-role">
-                        Gameplay Programmer | Systems Designer
-                    </div>
-                </div>
-
-                <div class="footer-links">
-
-                    <a href="contact.html">
-                        Email
-                    </a>
-
-                    <a href="https://github.com/T-Sheehan"
-                       target="_blank" rel="noopener noreferrer">
-                        GitHub
-                    </a>
-
-                    <a href="https://www.linkedin.com/in/tsheehan9677"
-                       target="_blank" rel="noopener noreferrer">
-                        LinkedIn
-                    </a>
-
-                </div>
-
-            </div>
-
-            <div class="copyright">
-                &copy; 2026 Thomas Sheehan.
             </div>
 
         </div>
 
-    </footer>
+    </div>
 
-</body>
-</html>
+</section>
+
+
+<!-- EDUCATION -->
+
+<section class="section alternate-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Education</h2>
+        </div>
+
+        <article class="content-card">
+
+            <span class="section-label">
+                Current Education
+            </span>
+
+            <h3>Toronto Film School</h3>
+
+            <p class="metadata">
+                Video Game Design &amp; Development Diploma
+            </p>
+
+            <p class="metadata">
+                2026 &ndash; Present
+            </p>
+
+            <p>
+                Coursework includes gameplay programming,
+                artificial intelligence, game physics,
+                software development, game design and
+                collaborative production.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- DEVELOPMENT PHILOSOPHY -->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <h2>Development Philosophy</h2>
+
+            <p>
+                The principles that influence how
+                I approach game programming.
+            </p>
+
+        </div>
+
+        <div class="system-grid">
+
+            <article class="system-card">
+
+                <span class="system-index">01 /</span>
+
+                <h3>Modular Architecture</h3>
+
+                <p>
+                    I aim to separate functionality into
+                    manageable components that can be
+                    maintained, reused and expanded
+                    independently.
+                </p>
+
+            </article>
+
+            <article class="system-card">
+
+                <span class="system-index">02 /</span>
+
+                <h3>Purposeful Gameplay</h3>
+
+                <p>
+                    Technical systems should support
+                    the intended player experience rather
+                    than exist solely for their complexity.
+                </p>
+
+            </article>
+
+            <article class="system-card">
+
+                <span class="system-index">03 /</span>
+
+                <h3>Problem-Solving</h3>
+
+                <p>
+                    I approach technical challenges by
+                    identifying their underlying causes,
+                    testing solutions and refining
+                    implementations through iteration.
+                </p>
+
+            </article>
+
+            <article class="system-card">
+
+                <span class="system-index">04 /</span>
+
+                <h3>Continuous Learning</h3>
+
+                <p>
+                    I value developing a deeper understanding
+                    of programming fundamentals and applying
+                    new knowledge to practical development
+                    challenges.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>

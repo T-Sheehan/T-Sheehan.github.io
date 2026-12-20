@@ -1,0 +1,135 @@
+featured:
+  - deadline
+  - zero-sector
+
+order:
+  - blood-avenger
+  - zero-sector
+  - stone-skipper
+  - deadline
+
+items:
+
+  blood-avenger:
+    title: Blood Avenger
+    engine: Unreal Engine 5
+    language: C++
+    type: Collaborative Capstone Project
+    role: AI & UI Programmer
+    year: 2026
+
+    description: >
+      A third-person action game featuring coordinated
+      enemy encounters, hierarchical AI architecture
+      and modular combat systems.
+
+    video_id: "CI5ooKDKCxg"
+
+    focus:
+      - Artificial Intelligence
+      - Enemy Combat
+      - Systems Architecture
+
+    tags:
+      - Unreal Engine 5
+      - C++
+      - Enemy AI
+      - Behaviour Trees
+      - State Machines
+      - Combat Systems
+
+    next: zero-sector
+
+
+  zero-sector:
+    title: Zero Sector
+    engine: Unity
+    language: C#
+    type: Individual Project
+    role: Game Programmer
+    year: 2026
+
+    description: >
+      A physics-driven arcade space shooter featuring
+      momentum-based movement, gravitational forces,
+      distinct enemy behaviours and a toroidal game world.
+
+    video_id: "m5dby4-u3P0"
+
+    focus:
+      - Physics
+      - Artificial Intelligence
+      - Gameplay Systems
+
+    tags:
+      - Unity
+      - C#
+      - Physics
+      - Steering Behaviours
+      - World Wrapping
+      - Gameplay Systems
+
+    next: stone-skipper
+
+
+  stone-skipper:
+    title: Stone Skipper
+    engine: Unity
+    language: C#
+    type: Individual Physics Project
+    role: Game Programmer
+    year: 2026
+
+    description: >
+      A 3D physics simulation featuring dynamic water
+      surfaces, projectile trajectories, rotational
+      motion and stone-water collision mechanics.
+
+    video_id: "Fn0bb3NtqO"
+
+    focus:
+      - Physics Simulation
+      - Procedural Meshes
+      - Collision Response
+
+    tags:
+      - Unity
+      - C#
+      - Physics Simulation
+      - Procedural Meshes
+      - Projectile Motion
+      - Collision Response
+
+    next: deadline
+
+
+  deadline:
+    title: Deadline
+    engine: Unreal Engine 5
+    language: C++
+    type: Individual Project
+    role: Game Programmer
+    year: 2026
+    status: Completed Academic Prototype
+
+    description: >
+      A first-person arena survival shooter featuring
+      weapon evolution, gravity manipulation,
+      heat management and modular combat systems.
+
+    video_id: "q1LZq1jqBTQ"
+
+    focus:
+      - First-Person Combat
+      - Gravity Manipulation
+      - Dynamic Gameplay Systems
+
+    tags:
+      - Unreal Engine 5
+      - C++
+      - FPS Combat Systems
+      - Gravity Manipulation
+      - Weapon Evolution
+      - Enemy AI
+
+    next: blood-avenger

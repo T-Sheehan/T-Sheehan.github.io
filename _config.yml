@@ -1,0 +1,50 @@
+title: Thomas Sheehan
+
+description: >
+  Gameplay Programmer and Systems Designer.
+  Game programming portfolio featuring C++, C#,
+  Unreal Engine and Unity.
+
+url: "https://t-sheehan.github.io"
+baseurl: ""
+
+portfolio:
+  role_primary: Gameplay Programmer
+  role_secondary: Systems Designer
+  logo: /assets/images/logo.webp
+
+  profile_image: /assets/images/profile.webp
+  resume_pdf: /assets/documents/ThomasSheehan-Resume.pdf
+  location: Guelph, Ontario, Canada
+  contact_endpoint: "https://formspree.io/f/mzegrppj"
+
+  github: https://github.com/T-Sheehan
+  linkedin: https://www.linkedin.com/in/tsheehan9677
+  email: sheehanthomas003@gmail.com
+
+navigation:
+  - title: Home
+    url: /index.html
+    id: home
+
+  - title: Projects
+    url: /projects.html
+    id: projects
+
+  - title: About
+    url: /about.html
+    id: about
+
+  - title: Résumé
+    url: /resume.html
+    id: resume
+
+  - title: Contact
+    url: /contact.html
+    id: contact
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    {% assign page_title = page.title %}
+    {% assign page_description = page.description %}
+
+    {% if page.project_id %}
+
+        {% assign project = site.data.projects.items[page.project_id] %}
+        {% assign page_title = project.title %}
+        {% assign page_description = project.description %}
+
+    {% endif %}
+
+    <meta name="description"
+          content="{{ page_description | default: site.description | escape }}">
+
+    <title>{{ page_title | escape }} | {{ site.title | escape }}</title>
+
+    <link rel="stylesheet"
+          href="{{ '/css/style.css' | relative_url }}">
+
+    <link rel="icon"
+          type="image/webp"
+          href="{{ site.portfolio.logo | relative_url }}">
+
+</head>
+
+<body>
+
+    {% include header.html %}
+
+    <main>
+
+        {{ content }}
+
+    </main>
+
+    {% include footer.html %}
+
+    {% for script in page.scripts %}
+
+        <script src="{{ script | relative_url }}"></script>
+
+    {% endfor %}
+
+</body>
+
+</html>

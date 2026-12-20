@@ -1,0 +1,92 @@
+{% assign project = site.data.projects.items[include.id] %}
+
+{% assign project_url = '/projects/' 
+    | append: include.id 
+    | append: '.html' %}
+
+{% assign thumbnail = '/assets/images/' 
+    | append: include.id 
+    | append: '/thumbnail.jpg' %}
+
+{% assign heading = "h2" %}
+{% assign tag_limit = 6 %}
+{% assign link_text = "View Case Study" %}
+
+{% if include.featured %}
+
+    {% assign heading = "h3" %}
+    {% assign tag_limit = 4 %}
+    {% assign link_text = "View Project" %}
+
+{% endif %}
+
+<article class="project-card">
+
+    <a class="project-media {{ include.id }}"
+       href="{{ project_url | relative_url }}"
+       aria-label="View {{ project.title | escape }}"
+       data-thumbnail
+       style="--project-thumbnail:
+              url('{{ thumbnail | relative_url }}');">
+
+        <div class="project-media-label">
+
+            <strong>{{ project.title }}</strong>
+
+            <span>
+                {{ project.engine }} |
+                {{ project.language }}
+            </span>
+
+        </div>
+
+    </a>
+
+    <div class="project-content">
+
+        <span class="project-category">
+
+            {{ project.type }}
+
+        </span>
+
+        <{{ heading }}>
+            {{ project.title }}
+        </{{ heading }}>
+
+        <p class="project-role">
+
+            {{ project.role }}
+
+            {% unless include.featured %}
+                | {{ project.year }}
+            {% endunless %}
+
+        </p>
+
+        <p class="project-description">
+
+            {{ project.description }}
+
+        </p>
+
+        <div class="tags">
+
+            {% for tag in project.tags limit:tag_limit %}
+
+                <span>{{ tag }}</span>
+
+            {% endfor %}
+
+        </div>
+
+        <a class="project-link"
+           href="{{ project_url | relative_url }}">
+
+            {{ link_text }} &rarr;
+
+        </a>
+
+    </div>
+
+</article>

@@ -1,176 +1,97 @@
+---
+layout: default
+title: Résumé
+nav: resume
+description: Technical skills, project experience, education and professional background.
+---
 
-<!DOCTYPE html>
-<html lang="en">
+<section class="page-hero">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <div class="container page-hero-content">
 
-    <meta name="description"
-          content="Thomas Sheehan's professional résumé, technical skills, project experience and education.">
+        <span class="section-label">
+            Professional Experience
+        </span>
 
-    <title>Résumé | Thomas Sheehan</title>
+        <h1>Résumé</h1>
 
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" type="image/webp"
-          href="assets/images/logo.webp">
-</head>
+        <p>
+            My technical skills, project experience,
+            education and professional background.
+        </p>
 
-<body>
+    </div>
 
-    <header class="site-header">
+</section>
 
-        <nav class="navigation container">
 
-            <a class="site-logo" href="index.html">
-                <img class="brand-logo"
-                     src="assets/images/logo.webp"
-                     alt="">
-                <span>Thomas Sheehan</span>
+<!-- RESUME DOCUMENT -->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="resume-actions">
+
+            <a class="button button-primary"
+               href="{{ site.portfolio.resume_pdf | relative_url }}"
+               download>
+
+                Download Résumé
+
             </a>
 
-            <div class="nav-links">
-                <a href="index.html">Home</a>
-                <a href="projects.html">Projects</a>
-                <a href="about.html">About</a>
+            <a class="button button-secondary"
+               href="{{ site.portfolio.resume_pdf | relative_url }}"
+               target="_blank"
+               rel="noopener noreferrer">
 
-                <a class="active" aria-current="page"
-                   href="resume.html">Résumé</a>
+                Open PDF
 
-                <a href="contact.html">Contact</a>
-            </div>
-
-        </nav>
-
-    </header>
-
-
-    <main>
-
-        <section class="page-hero">
-
-            <div class="container page-hero-content">
-
-                <span class="section-label">
-                    Professional Experience
-                </span>
-
-                <h1>Résumé</h1>
-
-                <p>
-                    My technical skills, project experience,
-                    education and professional background.
-                </p>
-
-            </div>
-
-        </section>
-
-
-        <section class="section">
-
-            <div class="container">
-
-                <div class="resume-actions">
-
-                    <a class="button button-primary"
-                       href="assets/documents/ThomasSheehan-Resume.pdf"
-                       download>
-                        Download Résumé
-                    </a>
-
-                    <a class="button button-secondary"
-                       href="assets/documents/ThomasSheehan-Resume.pdf"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        Open PDF
-                    </a>
-
-                </div>
-
-
-                <div class="resume-container">
-
-                    <object
-                        class="resume-viewer"
-                        data="assets/documents/ThomasSheehan-Resume.pdf"
-                        type="application/pdf"
-                        aria-label="Thomas Sheehan's résumé">
-
-                        <div class="media-placeholder">
-
-                            <h3>Résumé Preview Unavailable</h3>
-
-                            <p>
-                                You can still view or download
-                                the full PDF document.
-                            </p>
-
-                            <a class="button button-primary"
-                               href="assets/documents/ThomasSheehan-Resume.pdf">
-                                Open Résumé
-                            </a>
-
-                        </div>
-
-                    </object>
-
-                </div>
-
-                <p class="resume-note">
-                    If the embedded preview does not display
-                    correctly, use the Open PDF button above.
-                </p>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <footer class="site-footer">
-
-        <div class="container">
-
-            <div class="footer-layout">
-
-                <div>
-                    <div class="footer-name">Thomas Sheehan</div>
-
-                    <div class="footer-role">
-                        Gameplay Programmer | Systems Designer
-                    </div>
-                </div>
-
-                <div class="footer-links">
-
-                    <a href="contact.html">
-                        Email
-                    </a>
-
-                    <a href="https://github.com/T-Sheehan"
-                       target="_blank" rel="noopener noreferrer">
-                        GitHub
-                    </a>
-
-                    <a href="https://www.linkedin.com/in/tsheehan9677"
-                       target="_blank" rel="noopener noreferrer">
-                        LinkedIn
-                    </a>
-
-                </div>
-
-            </div>
-
-            <div class="copyright">
-                &copy; 2026 Thomas Sheehan.
-            </div>
+            </a>
 
         </div>
 
-    </footer>
 
-</body>
-</html>
+        <!-- DOCUMENT PREVIEW -->
+
+        <div class="resume-container">
+
+            <object
+                class="resume-viewer"
+                data="{{ site.portfolio.resume_pdf | relative_url }}"
+                type="application/pdf"
+                aria-label="{{ site.title }}'s résumé">
+
+                <div class="media-placeholder">
+
+                    <h3>Résumé Preview Unavailable</h3>
+
+                    <p>
+                        You can still view or download
+                        the full PDF document.
+                    </p>
+
+                    <a class="button button-primary"
+                       href="{{ site.portfolio.resume_pdf | relative_url }}"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        Open Résumé
+
+                    </a>
+
+                </div>
+
+            </object>
+
+        </div>
+
+        <p class="resume-note">
+            If the embedded preview does not display
+            correctly, use the Open PDF button above.
+        </p>
+
+    </div>
+
+</section>

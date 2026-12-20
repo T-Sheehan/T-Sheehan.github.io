@@ -1,0 +1,204 @@
+---
+layout: default
+---
+
+{% assign project = site.data.projects.items[page.project_id] %}
+
+{% assign thumbnail = '/assets/images/'
+    | append: page.project_id
+    | append: '/thumbnail.jpg' %}
+
+
+<section class="page-hero">
+
+    <div class="container">
+
+        <div class="breadcrumb">
+
+            <a href="{{ '/projects.html' | relative_url }}">
+                Projects
+            </a>
+
+            / {{ project.title }}
+
+        </div>
+
+        <div class="page-hero-content">
+
+            <span class="section-label">
+
+                {{ project.type }}
+
+                {% if project.status %}
+                    | {{ project.status }}
+                {% endif %}
+
+            </span>
+
+            <h1>{{ project.title }}</h1>
+
+            <p>
+
+                {% for item in project.focus %}
+
+                    {{ item }}
+
+                    {% unless forloop.last %}
+
+                        <span class="accent-divider">|</span>
+
+                    {% endunless %}
+
+                {% endfor %}
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="section-compact">
+
+    <div class="container project-detail-layout">
+
+        <div class="project-banner">
+
+            {% if project.video_id and project.video_id != "" %}
+
+                <div class="project-video">
+
+                    <iframe
+                        src="https://www.youtube-nocookie.com/embed/{{ project.video_id }}"
+                        title="{{ project.title | escape }} Gameplay Showcase"
+                        loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+
+                </div>
+
+                <div class="project-video-caption">
+
+                    <h2>Gameplay Showcase</h2>
+
+                    <a href="https://www.youtube.com/watch?v={{ project.video_id }}"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        Watch on YouTube &rarr;
+
+                    </a>
+
+                </div>
+
+            {% else %}
+
+                <div class="project-media {{ page.project_id }}"
+                     data-thumbnail
+                     style="--project-thumbnail:
+                            url('{{ thumbnail | relative_url }}');">
+
+                    <div class="project-media-label">
+
+                        <strong>{{ project.title }}</strong>
+
+                        <span>
+                            {{ project.engine }} |
+                            {{ project.language }}
+                        </span>
+
+                    </div>
+
+                </div>
+
+            {% endif %}
+
+        </div>
+
+
+        <dl class="project-facts">
+
+            <div class="fact">
+                <dt>My Role</dt>
+                <dd>{{ project.role }}</dd>
+            </div>
+
+            <div class="fact">
+                <dt>Engine</dt>
+                <dd>{{ project.engine }}</dd>
+            </div>
+
+            <div class="fact">
+                <dt>Programming Language</dt>
+                <dd>{{ project.language }}</dd>
+            </div>
+
+            <div class="fact">
+                <dt>Project Type</dt>
+                <dd>{{ project.type }}</dd>
+            </div>
+
+            {% if project.status %}
+
+                <div class="fact">
+                    <dt>Status</dt>
+                    <dd>{{ project.status }}</dd>
+                </div>
+
+            {% endif %}
+
+            <div class="fact">
+                <dt>Year</dt>
+                <dd>{{ project.year }}</dd>
+            </div>
+
+        </dl>
+
+    </div>
+
+</section>
+
+
+<!-- UNIQUE PROJECT CONTENT -->
+
+{{ content }}
+
+
+<!-- PROJECT NAVIGATION -->
+
+<section class="section-compact">
+
+    <div class="container project-navigation">
+
+        <a class="text-link"
+           href="{{ '/projects.html' | relative_url }}">
+
+            &larr; All Projects
+
+        </a>
+
+        {% if project.next %}
+
+            {% assign next_project =
+                site.data.projects.items[project.next] %}
+
+            {% assign next_url = '/projects/'
+                | append: project.next
+                | append: '.html' %}
+
+            <a class="button button-secondary"
+               href="{{ next_url | relative_url }}">
+
+                View {{ next_project.title }} &rarr;
+
+            </a>
+
+        {% endif %}
+
+    </div>
+
+</section>

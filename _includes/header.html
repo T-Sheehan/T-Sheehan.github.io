@@ -1,0 +1,37 @@
+<header class="site-header">
+
+    <nav class="navigation container">
+
+        <a class="site-logo"
+           href="{{ '/index.html' | relative_url }}">
+
+            <img class="brand-logo"
+                 src="{{ site.portfolio.logo | relative_url }}"
+                 alt="">
+
+            <span>{{ site.title }}</span>
+
+        </a>
+
+        <div class="nav-links">
+
+            {% for link in site.navigation %}
+
+                <a href="{{ link.url | relative_url }}"
+
+                   {% if page.nav == link.id %}
+                   class="active"
+                   aria-current="page"
+                   {% endif %}>
+
+                    {{ link.title }}
+
+                </a>
+
+            {% endfor %}
+
+        </div>
+
+    </nav>
+
+</header>
