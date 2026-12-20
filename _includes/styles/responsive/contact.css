@@ -1,0 +1,29 @@
+/* =========================================================
+   CONTACT RESPONSIVE LAYOUT
+   ========================================================= */
+
+@media (max-width: 760px) {
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form-panel {
+        padding: 20px;
+    }
+
+    .contact-sidebar {
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 500px) {
+
+    .contact-sidebar {
+        grid-template-columns: 1fr;
+    }
+}
+

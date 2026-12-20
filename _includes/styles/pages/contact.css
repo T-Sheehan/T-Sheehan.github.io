@@ -1,0 +1,54 @@
+/* =========================================================
+   CONTACT
+   ========================================================= */
+
+.contact-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 22px;
+}
+
+.contact-card {
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    padding: 28px;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-top: 2px solid var(--accent);
+    border-radius: var(--radius);
+}
+
+.contact-card h2 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.contact-card p {
+    font-size: 14px;
+}
+
+.contact-address {
+    display: block;
+
+    margin: 12px 0 22px;
+
+    color: var(--accent-hover);
+
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.contact-card .button {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+

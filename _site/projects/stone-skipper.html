@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    
+    
+
+    
+
+    <meta name="description"
+          content="A 3D physics simulation featuring dynamic water surfaces, projectile trajectories, rotational motion and stone-water collision mechanics.
+">
+
+    <title>Stone Skipper | Thomas Sheehan</title>
+
+    <link rel="stylesheet"
+          href="/css/style.css">
+
+    <link rel="icon"
+          type="image/webp"
+          href="/assets/images/logo.webp">
+
+</head>
+
+<body>
+
+    <header class="site-header">
+
+    <nav class="navigation container">
+
+        <a class="site-logo"
+           href="/index.html">
+
+            <img class="brand-logo"
+                 src="/assets/images/logo.webp"
+                 alt="">
+
+            <span>Thomas Sheehan</span>
+
+        </a>
+
+        <div class="nav-links">
+
+            
+
+                <a href="/index.html"
+
+                   >
+
+                    Home
+
+                </a>
+
+            
+
+                <a href="/projects.html"
+
+                   
+                   class="active"
+                   aria-current="page"
+                   >
+
+                    Projects
+
+                </a>
+
+            
+
+                <a href="/about.html"
+
+                   >
+
+                    About
+
+                </a>
+
+            
+
+                <a href="/resume.html"
+
+                   >
+
+                    Résumé
+
+                </a>
+
+            
+
+                <a href="/contact.html"
+
+                   >
+
+                    Contact
+
+                </a>
+
+            
+
+        </div>
+
+    </nav>
+
+</header>
+
+    <main>
+
+        
+
+
+
+
+<section class="page-hero">
+
+    <div class="container">
+
+        <div class="breadcrumb">
+
+            <a href="/projects.html">
+                Projects
+            </a>
+
+            / Stone Skipper
+
+        </div>
+
+        <div class="page-hero-content">
+
+            <span class="section-label">
+
+                Individual Physics Project
+
+                
+
+            </span>
+
+            <h1>Stone Skipper</h1>
+
+            <p>
+
+                
+
+                    Physics Simulation
+
+                    
+
+                        <span class="accent-divider">|</span>
+
+                    
+
+                
+
+                    Procedural Meshes
+
+                    
+
+                        <span class="accent-divider">|</span>
+
+                    
+
+                
+
+                    Collision Response
+
+                    
+
+                
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="section-compact">
+
+    <div class="container project-detail-layout">
+
+        <div class="project-banner">
+
+            
+
+                <div class="project-video">
+
+                    <iframe
+                        src="https://www.youtube-nocookie.com/embed/Fn0bb3NtqO"
+                        title="Stone Skipper Gameplay Showcase"
+                        loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+
+                </div>
+
+                <div class="project-video-caption">
+
+                    <h2>Gameplay Showcase</h2>
+
+                    <a href="https://www.youtube.com/watch?v=Fn0bb3NtqO"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        Watch on YouTube &rarr;
+
+                    </a>
+
+                </div>
+
+            
+
+        </div>
+
+
+        <dl class="project-facts">
+
+            <div class="fact">
+                <dt>My Role</dt>
+                <dd>Game Programmer</dd>
+            </div>
+
+            <div class="fact">
+                <dt>Engine</dt>
+                <dd>Unity</dd>
+            </div>
+
+            <div class="fact">
+                <dt>Programming Language</dt>
+                <dd>C#</dd>
+            </div>
+
+            <div class="fact">
+                <dt>Project Type</dt>
+                <dd>Individual Physics Project</dd>
+            </div>
+
+            
+
+            <div class="fact">
+                <dt>Year</dt>
+                <dd>2026</dd>
+            </div>
+
+        </dl>
+
+    </div>
+
+</section>
+
+
+<!-- UNIQUE PROJECT CONTENT -->
+
+<!-- PROJECT OVERVIEW -->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Project Overview</h2>
+        </div>
+
+        <p>
+            Stone Skipper is a 3D physics-based arcade game
+            developed to explore the mechanics behind
+            skipping stones across water.
+        </p>
+
+        <p>
+            The player adjusts the direction, angle,
+            throwing force and spin of a stone with the
+            objective of achieving the greatest possible
+            skipping distance.
+        </p>
+
+        <p>
+            The project explores how projectile motion,
+            impact conditions, rotational motion and
+            water surface behaviour can be translated
+            into an interactive gameplay experience.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- TECHNICAL SYSTEMS -->
+
+<section class="section alternate-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Technical Systems</h2>
+        </div>
+
+        <div class="system-grid">
+
+            <article class="system-card">
+
+                <span class="system-index">01 / Physics</span>
+
+                <h3>Projectile Motion</h3>
+
+                <p>
+                    The stone's trajectory is influenced
+                    by its initial launch velocity,
+                    throwing angle and gravity.
+                </p>
+
+            </article>
+
+            <article class="system-card">
+
+                <span class="system-index">02 / Physics</span>
+
+                <h3>Water Surface Interactions</h3>
+
+                <p>
+                    The skipping mechanic calculates
+                    collision response and the conditions
+                    required for a stone to rebound from
+                    the water surface.
+                </p>
+
+            </article>
+
+            <article class="system-card">
+
+                <span class="system-index">03 / Physics</span>
+
+                <h3>Rotational Motion</h3>
+
+                <p>
+                    Stone spin is a controllable parameter
+                    used to explore the relationship between
+                    rotation, stability and skipping behaviour.
+                </p>
+
+            </article>
+
+            <article class="system-card">
+
+                <span class="system-index">04 / Graphics</span>
+
+                <h3>Procedural Water Surface</h3>
+
+                <p>
+                    A procedurally generated mesh provides
+                    a dynamically changing water surface,
+                    replacing the limitations of a static
+                    flat plane.
+                </p>
+
+            </article>
+
+            <article class="system-card">
+
+                <span class="system-index">05 / Gameplay</span>
+
+                <h3>Throwing Controls</h3>
+
+                <p>
+                    Adjustable throwing parameters allow
+                    players to experiment with different
+                    launch conditions and refine their technique.
+                </p>
+
+            </article>
+
+            <article class="system-card">
+
+                <span class="system-index">06 / Gameplay</span>
+
+                <h3>Distance Tracking</h3>
+
+                <p>
+                    Throw distance provides measurable
+                    feedback, allowing players to compare
+                    the results of different throws.
+                </p>
+
+            </article>
+
+            <article class="system-card">
+
+                <span class="system-index">07 / Systems</span>
+
+                <h3>Dynamic Camera</h3>
+
+                <p>
+                    A camera-follow system allows the
+                    player to observe the stone's
+                    trajectory and subsequent water
+                    surface interactions.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PHYSICS DESIGN -->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Physics Design</h2>
+        </div>
+
+        <p>
+            The primary technical challenge is translating
+            continuous physical motion and repeated water
+            impacts into an understandable, controllable
+            and enjoyable gameplay mechanic.
+        </p>
+
+        <div class="technical-diagram">
+
+            <div class="diagram-node">Launch Parameters</div>
+
+            <span class="diagram-arrow">&rarr;</span>
+
+            <div class="diagram-node">Projectile Motion</div>
+
+            <span class="diagram-arrow">&rarr;</span>
+
+            <div class="diagram-node">Water Impact</div>
+
+            <span class="diagram-arrow">&rarr;</span>
+
+            <div class="diagram-node">Bounce Response</div>
+
+        </div>
+
+        <p class="diagram-caption">
+            Simplified overview of the stone skipping
+            simulation process.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- TECHNICAL CASE STUDIES -->
+
+<section class="section alternate-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Challenges &amp; Solutions</h2>
+        </div>
+
+
+        <article class="case-study">
+
+            <h3>Stone-Water Collision Response</h3>
+
+            <h4>The Challenge</h4>
+
+            <p>
+                Conventional collision response does not
+                fully represent the relationship between
+                stone velocity, impact angle and the
+                conditions required for skipping.
+            </p>
+
+            <h4>The Implementation</h4>
+
+            <p>
+                A custom physics system evaluates the
+                stone's motion and water surface interactions
+                to determine its subsequent behaviour.
+            </p>
+
+            <h4>The Result</h4>
+
+            <p>
+                Different throwing conditions produce
+                different trajectories and skipping
+                outcomes.
+            </p>
+
+        </article>
+
+
+        <article class="case-study">
+
+            <h3>Dynamic Water Representation</h3>
+
+            <h4>The Challenge</h4>
+
+            <p>
+                A static water plane provides limited
+                visual and physical representation
+                of a changing water surface.
+            </p>
+
+            <h4>The Implementation</h4>
+
+            <p>
+                The water surface was developed using
+                a procedurally generated mesh that supports
+                changing surface heights.
+            </p>
+
+            <h4>The Result</h4>
+
+            <p>
+                The water surface provides a foundation
+                for more varied visual and physical
+                interactions during the simulation.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECT NAVIGATION -->
+
+<section class="section-compact">
+
+    <div class="container project-navigation">
+
+        <a class="text-link"
+           href="/projects.html">
+
+            &larr; All Projects
+
+        </a>
+
+        
+
+            
+
+            
+
+            <a class="button button-secondary"
+               href="/projects/deadline.html">
+
+                View Deadline &rarr;
+
+            </a>
+
+        
+
+    </div>
+
+</section>
+
+    </main>
+
+    <footer class="site-footer">
+
+    <div class="container">
+
+        <div class="footer-layout">
+
+            <div>
+
+                <div class="footer-name">
+                    Thomas Sheehan
+                </div>
+
+                <div class="footer-role">
+                    Gameplay Programmer
+                    |
+                    Systems Designer
+                </div>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="/contact.html">
+                    Email
+                </a>
+
+                <a href="https://github.com/T-Sheehan"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    GitHub
+
+                </a>
+
+                <a href="https://www.linkedin.com/in/tsheehan9677"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    LinkedIn
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+
+            &copy; 2026
+            Thomas Sheehan.
+
+        </div>
+
+    </div>
+
+</footer>
+
+    
+
+</body>
+
+</html>

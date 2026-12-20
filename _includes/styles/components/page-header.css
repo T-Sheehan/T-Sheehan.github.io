@@ -1,0 +1,28 @@
+/* =========================================================
+   PAGE HEADERS
+   ========================================================= */
+
+.page-hero {
+    padding: 55px 0 40px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.page-hero-content {
+    border-left: 2px solid var(--accent);
+    padding-left: 25px;
+}
+
+.page-hero h1 {
+    font-size: clamp(32px, 5vw, 46px);
+}
+
+.page-hero p {
+    max-width: 750px;
+
+    margin-top: 14px;
+
+    font-size: 15px;
+}
+
+

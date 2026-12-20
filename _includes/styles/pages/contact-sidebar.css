@@ -1,0 +1,46 @@
+/* =========================================================
+   CONTACT SIDEBAR
+   ========================================================= */
+
+.contact-sidebar {
+    display: flex;
+    flex-direction: column;
+
+    gap: 18px;
+}
+
+.contact-info-card {
+    min-width: 0;
+
+    padding: 22px;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-left: 2px solid var(--accent);
+
+    border-radius: var(--radius);
+}
+
+.contact-info-card h3 {
+    margin-bottom: 10px;
+
+    font-size: 19px;
+}
+
+.contact-info-card p {
+    margin-bottom: 10px;
+
+    font-size: 13px;
+}
+
+.contact-info-card .section-label {
+    font-size: 10px;
+}
+
+.contact-info-card .contact-address {
+    margin: 0;
+
+    overflow-wrap: anywhere;
+}
+

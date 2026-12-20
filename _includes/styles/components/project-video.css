@@ -1,0 +1,66 @@
+/* =========================================================
+   PROJECT GAMEPLAY VIDEOS
+   ========================================================= */
+
+.project-banner {
+    min-width: 0;
+    overflow: hidden;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+.project-video {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #171717;
+    overflow: hidden;
+}
+
+.project-video iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.project-video-caption {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 10px;
+    padding: 16px 20px;
+
+    border-top: 2px solid var(--accent);
+}
+
+.project-video-caption h2 {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.project-video-caption a {
+    color: var(--accent-hover);
+    font-size: 12px;
+}
+
+.project-video-caption a:hover {
+    color: var(--text-primary);
+}
+
+.project-media[data-thumbnail] {
+    background-image:
+        linear-gradient(
+            to top,
+            rgba(0, 0, 0, 0.85),
+            rgba(0, 0, 0, 0.05) 70%
+        ),
+        var(--project-thumbnail);
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}

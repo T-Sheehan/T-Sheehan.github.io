@@ -1,0 +1,90 @@
+/* =========================================================
+   GENERAL LAYOUT
+   ========================================================= */
+
+.container {
+    width: min(92%, var(--max-width));
+    margin-inline: auto;
+}
+
+.section {
+    padding: 65px 0;
+}
+
+.section-compact {
+    padding: 40px 0;
+}
+
+.alternate-section {
+    background: rgba(0, 0, 0, 0.12);
+
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.section-heading {
+    margin-bottom: 30px;
+}
+
+.section-heading h2 {
+    font-size: 27px;
+}
+
+.section-heading h2::after {
+    content: "";
+
+    display: block;
+
+    width: 70px;
+    height: 2px;
+
+    margin-top: 12px;
+
+    background: var(--accent);
+}
+
+.section-heading p {
+    max-width: 750px;
+    margin-top: 15px;
+}
+
+.section-label {
+    display: block;
+
+    margin-bottom: 12px;
+
+    color: var(--accent-hover);
+
+    font-size: 11px;
+    font-weight: 600;
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.accent-divider {
+    color: var(--accent);
+    padding-inline: 3px;
+}
+
+.muted {
+    color: var(--text-secondary);
+}
+
+.text-link {
+    display: inline-block;
+
+    color: var(--accent-hover);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.text-link:hover {
+    color: var(--text-primary);
+}
+
+.section-actions {
+    margin-top: 30px;
+}
+
+

@@ -1,0 +1,145 @@
+/* =========================================================
+   CONTACT FORM
+   ========================================================= */
+
+.contact-layout {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.7fr)
+        minmax(0, 1fr);
+
+    align-items: start;
+    gap: 30px;
+}
+
+.contact-form-panel {
+    padding: 30px;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-top: 2px solid var(--accent);
+    border-radius: var(--radius);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+.form-group label {
+    color: var(--text-primary);
+
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+
+    padding: 13px 15px;
+
+    background: var(--surface-dark);
+
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+
+    color: var(--text-primary);
+
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.6;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #999999;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+
+    border-color: var(--accent);
+
+    box-shadow:
+        0 0 0 2px rgba(212, 59, 59, 0.15);
+}
+
+.form-group textarea {
+    min-height: 180px;
+
+    resize: vertical;
+}
+
+.contact-form .button {
+    width: 100%;
+
+    font-family: inherit;
+
+    cursor: pointer;
+}
+
+.contact-form .button:disabled {
+    opacity: 0.6;
+
+    cursor: wait;
+}
+
+.form-privacy {
+    margin: 0;
+
+    color: var(--text-secondary);
+
+    font-size: 11px;
+}
+
+.form-status {
+    margin: 0;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    text-align: center;
+}
+
+.form-status:empty {
+    display: none;
+}
+
+.form-status.success {
+    padding: 12px;
+
+    color: #8BD5A1;
+
+    background: rgba(70, 160, 100, 0.08);
+
+    border: 1px solid #487B58;
+}
+
+.form-status.error {
+    padding: 12px;
+
+    color: var(--accent-hover);
+
+    background: rgba(212, 59, 59, 0.08);
+
+    border: 1px solid var(--accent);
+}
+
+

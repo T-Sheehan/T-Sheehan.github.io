@@ -1,0 +1,36 @@
+/* =========================================================
+   THOMAS SHEEHAN
+   Game Programming Portfolio
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+
+/* =========================================================
+   THEME
+   ========================================================= */
+
+:root {
+    --background: #262626;
+    --surface: #2D2D2D;
+    --surface-alt: #292929;
+    --surface-dark: #202020;
+
+    --border: #414141;
+
+    --text-primary: #F5F5F5;
+    --text-secondary: #BDBDBD;
+
+    --accent: #D43B3B;
+    --accent-dark: #B92B2B;
+    --accent-hover: #EF7777;
+
+    --max-width: 1200px;
+    --radius: 3px;
+
+    --honeycomb-size: 120px 69.28px;
+
+    --honeycomb-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='34.64' viewBox='0 0 60 34.64'%3E%3Cpath d='M0 17.32H10L20 0H40L50 17.32H60M10 17.32L20 34.64H40L50 17.32' fill='none' stroke='white' stroke-opacity='.03' stroke-width='1'/%3E%3C/svg%3E");
+}
+
+

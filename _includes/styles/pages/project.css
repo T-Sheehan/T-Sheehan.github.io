@@ -1,0 +1,241 @@
+/* =========================================================
+   PROJECT DETAIL PAGES
+   ========================================================= */
+
+.breadcrumb {
+    margin-bottom: 18px;
+
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.breadcrumb a {
+    color: var(--accent-hover);
+}
+
+.project-detail-layout {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 2fr)
+        minmax(0, 1fr);
+
+    align-items: start;
+    gap: 30px;
+}
+
+.project-facts {
+    display: grid;
+    gap: 0;
+
+    padding: 20px;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-top: 2px solid var(--accent);
+}
+
+.fact {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.fact:first-child {
+    padding-top: 0;
+}
+
+.fact:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.fact dt {
+    color: var(--text-secondary);
+
+    font-size: 10px;
+    font-weight: 500;
+
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.fact dd {
+    margin-top: 4px;
+
+    color: var(--text-primary);
+
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.system-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+.system-card {
+    padding: 25px;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-left: 2px solid var(--accent);
+    border-radius: var(--radius);
+}
+
+.system-card h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.system-card p {
+    font-size: 14px;
+}
+
+.system-index {
+    display: block;
+
+    margin-bottom: 12px;
+
+    color: var(--accent-hover);
+
+    font-size: 11px;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.case-study {
+    margin-bottom: 22px;
+    padding: 26px;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-top: 2px solid var(--accent);
+}
+
+.case-study:last-child {
+    margin-bottom: 0;
+}
+
+.case-study h3 {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.case-study h4 {
+    margin-bottom: 7px;
+
+    color: var(--accent-hover);
+
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.case-study p {
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.case-study p:last-child {
+    margin-bottom: 0;
+}
+
+.metadata {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.technical-diagram {
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 12px;
+
+    margin: 24px 0;
+    padding: 25px;
+
+    background: var(--surface-dark);
+    border: 1px solid var(--border);
+}
+
+.diagram-node {
+    min-width: 110px;
+
+    padding: 13px;
+
+    border: 1px solid var(--accent);
+    background: var(--surface);
+
+    text-align: center;
+
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.diagram-arrow {
+    color: var(--accent-hover);
+    font-size: 20px;
+}
+
+.diagram-caption {
+    color: var(--text-secondary);
+
+    font-size: 11px;
+    text-align: center;
+}
+
+.gallery-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+.gallery-grid figure {
+    background: var(--surface);
+    border: 1px solid var(--border);
+}
+
+.gallery-grid img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+
+    background: var(--surface-dark);
+}
+
+.gallery-grid figcaption {
+    padding: 14px;
+
+    font-size: 12px;
+    color: var(--text-secondary);
+
+    border-top: 1px solid var(--border);
+}
+
+.project-navigation {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    flex-wrap: wrap;
+    gap: 20px;
+
+    padding: 25px 0;
+}
+
+
